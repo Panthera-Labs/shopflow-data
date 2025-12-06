@@ -1,150 +1,190 @@
 import requests
+import html
+import json
+import re
+import time
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
-import re
-import json
-import html # Knižnica na opravu &quot;
-
-def xray_lidl(url):
-    print(f"Skenujem: {url}")
-
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
-
-    response = requests.get(url, headers=headers)
-    html_content = response.text
-
-    # Hľadané slovo (musí byť presne tak, ako ho vidíš v prehliadači, alebo časť z neho)
-    # Skúsime "paradajk", to chytí aj "paradajky", "paradajka" atď.
-    search_term = "paradajk"
-
-    index = html_content.find(search_term)
-
-    if index != -1:
-        print("\n✅ NAŠIEL SOM TO! Tu je okolie slova:")
-        print("-" * 50)
-
-        # Vytiahneme text okolo (context)
-        start = max(0, index - 100)
-        end = min(len(html_content), index + 100)
-
-        context = html_content[start:end]
-        print(context)
-        print("-" * 50)
-        print("Pošli mi, prosím, tento výpis medzi čiarami.")
-    else:
-        print("❌ Slovo sa nenašlo (možno je s veľkým P alebo inak skloňované?)")
 
 
-def scrape_lidl_category(url):
-    print(f"🛒 Sťahujem leták: {url}")
+# --- 1. ČASŤ: ROBOTNÍK (Scraper jednej kategórie) ---
+# Toto je ten vyladený kód z minula
 
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
+def get_json_list(text, key_name):
+    """Bezpečné vytiahnutie JSON zoznamu z textu."""
+    patterns = [f'"{key_name}":[', f'"{key_name}" : [', f'"{key_name}": [']
+    start_idx = -1
+    for p in patterns:
+        start_idx = text.find(p)
+        if start_idx != -1: break
+
+    if start_idx == -1: return None
+    array_start = text.find('[', start_idx)
+    if array_start == -1: return None
+
+    bracket_count = 0
+    json_str = ""
+    for i in range(array_start, len(text)):
+        char = text[i]
+        json_str += char
+        if char == '[':
+            bracket_count += 1
+        elif char == ']':
+            bracket_count -= 1
+        if bracket_count == 0: break
 
     try:
-        response = requests.get(url, headers=headers)
+        return json.loads(json_str)
+    except:
+        return None
 
-        # 1. Odčarovanie HTML entít (&quot; -> ")
+
+def fallback_price_search(html_text, product_name):
+    """Hľadanie ceny v texte, ak zlyhá JSON."""
+    start_pos = html_text.find(product_name)
+    if start_pos == -1: return None
+    chunk = html_text[start_pos: start_pos + 1500]
+    match = re.search(r'[>:"\s](\d+\.\d{2})[<,"}]', chunk)
+    if match: return float(match.group(1))
+    return None
+
+
+def scrape_category_items(url):
+    print(f"   ⛏️ Ťažím produkty z: {url}")
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+
+    try:
+        response = requests.get(url, headers=headers, timeout=10)
         clean_html = html.unescape(response.text)
 
-        # 2. Vytiahnutie zoznamu MIEN
-        names_match = re.search(r'"productnames"\s*:\s*\[(.*?)\]', clean_html)
+        names = get_json_list(clean_html, "productnames")
+        amounts = get_json_list(clean_html, "amounts")
+        lidlplus = get_json_list(clean_html, "lidlPlus")
 
-        # 3. Vytiahnutie zoznamu CIEN (amounts)
-        amounts_match = re.search(r'"amounts"\s*:\s*\[(.*?)\]', clean_html)
-
-        if names_match and amounts_match:
-            # Prevedieme stringy na Python zoznamy
-            # Pridáme [] okolo stringu, aby to json.loads pochopil
-            names_list = json.loads(f"[{names_match.group(1)}]")
-            prices_list = json.loads(f"[{amounts_match.group(1)}]")
-
-            print(f"\nNájdených {len(names_list)} položiek. Filtrujem ceny...\n")
-
-            found_products = []
-
-            # 4. Spárovanie (zip) - prejdeme oba zoznamy naraz
-            for name, price in zip(names_list, prices_list):
-                # Zaujímajú nás len položky, ktoré majú cenu (nie sú null)
-                if price is not None:
-                    # Uložíme do zoznamu
-                    item = {"name": name, "price": price}
-                    found_products.append(item)
-
-                    # Výpis do konzoly
-                    print(f"✅ {name:<40} {price} €")
-
-            print(f"\n--- HOTOVO ---")
-            print(f"Úspešne získaných {len(found_products)} produktov s cenou.")
-            return found_products
-
-        else:
-            print("❌ Nepodarilo sa nájsť dátové polia (Lidl zmenil názvy?).")
+        if not names:
             return []
 
+        max_len = len(names)
+        if not amounts: amounts = [None] * max_len
+        if not lidlplus: lidlplus = [None] * max_len
+
+        products = []
+        for i in range(max_len):
+            name = names[i]
+            if not name or len(name) < 2: continue
+
+            price = None
+
+            # Priorita 1: Bežná cena
+            if i < len(amounts) and amounts[i] is not None:
+                price = amounts[i]
+            # Priorita 2: Lidl Plus
+            elif i < len(lidlplus) and lidlplus[i] is not None:
+                try:
+                    lp_data = lidlplus[i]
+                    if isinstance(lp_data, list) and lp_data:
+                        price = lp_data[0].get('price', {}).get('price')
+                    elif isinstance(lp_data, dict):
+                        price = lp_data.get('price', {}).get('price')
+                except:
+                    pass
+
+            # Priorita 3: Fallback
+            if price is None:
+                price = fallback_price_search(clean_html, name)
+
+            if price:
+                products.append({"name": name, "price": price})
+
+        return products
+
     except Exception as e:
-        print(f"Chyba: {e}")
+        print(f"   ⚠️ Chyba pri scrapovaní kategórie: {e}")
         return []
 
-def get_current_offer_urls():
+
+# --- 2. ČASŤ: MANAŽÉR (Hľadanie kategórií) ---
+
+def find_all_categories():
     base_url = "https://www.lidl.sk/"
+    print(f"🔍 Skenujem hlavnú stránku: {base_url} ...")
 
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
-
-    print("Krok 1: Skenujem hlavnú stránku a hľadám aktuálne letáky...")
+    headers = {"User-Agent": "Mozilla/5.0"}
 
     try:
         response = requests.get(base_url, headers=headers)
-        if response.status_code != 200:
-            print("Chyba pri načítaní hlavnej stránky")
-            return []
-
         soup = BeautifulSoup(response.text, "lxml")
 
-        # Hľadáme všetky odkazy na stránke
-        all_links = soup.find_all("a", href=True)
+        # Hľadáme všetky odkazy
+        links = soup.find_all("a", href=True)
 
-        found_urls = set()  # Použijeme set, aby sme nemali duplicity
+        category_urls = set()
 
-        for link in all_links:
+        for link in links:
             href = link['href']
+            full_url = urljoin(base_url, href)
 
-            # FILTER: Hľadáme odkazy, ktoré vyzerajú ako kategórie ponúk
-            # Lidl má štruktúru: /c/nazov-akcie/a123456...
-            if "/c/" in href and "ovocie-a-zelenina" in href:
-                # Spojíme relatívnu cestu (napr. /c/akcia) s hlavnou doménou
-                full_url = urljoin(base_url, href)
-                found_urls.add(full_url)
+            # --- FILTROVACIA LOGIKA ---
+            # 1. Musí to byť podstránka /c/ (Category)
+            # 2. Musí obsahovať ID na konci (písmeno 'a' nasledované číslami), napr. a10060883
+            # 3. Vynecháme recepty, kariéru a právne veci
+            if "/c/" in full_url and re.search(r'/a\d+$', full_url):
+                if "recepty" not in full_url and "kariera" not in full_url:
+                    category_urls.add(full_url)
 
-        return list(found_urls)
+        sorted_urls = sorted(list(category_urls))
+        print(f"🎯 Našiel som {len(sorted_urls)} unikátnych kategórií.")
+        return sorted_urls
 
     except Exception as e:
-        print(f"Chyba: {e}")
+        print(f"❌ Chyba pri hľadaní kategórií: {e}")
         return []
 
-def main():
-    # 1. Získame dynamické URL
-    offer_urls = get_current_offer_urls()
 
-    if not offer_urls:
-        print("Nenašli sa žiadne odkazy na ponuky.")
+# --- 3. ČASŤ: HLAVNÝ PROGRAM ---
+
+def main():
+    print("=== LIDL SCRAPER V1.0 ===")
+
+    # 1. Získaj zoznam URL
+    urls = find_all_categories()
+
+    if not urls:
+        print("Koniec: Žiadne kategórie.")
         return
 
-    print(f"\nNašiel som {len(offer_urls)} aktívnych kategórií:")
-    for url in offer_urls:
-        print(f" -> {url}")
+    all_database = {}  # Tu budeme ukladať výsledky: { "URL_kategorie": [produkty...] }
+    total_products = 0
 
-    # 2. (Tu by sme neskôr vybrali prvú URL a stiahli z nej produkty)
-    # vybrana_url = offer_urls[0]
-    # scrape_products(vybrana_url)
+    # 2. Prechádzaj každú URL
+    for index, url in enumerate(urls):
+        print(f"\n[{index + 1}/{len(urls)}] Spracovávam kategóriu...")
+
+        # Získame názov kategórie z URL pre krajší výpis (napr. "ovocie-a-zelenina")
+        cat_name = url.split("/c/")[-1].split("/")[0]
+
+        items = scrape_category_items(url)
+
+        if items:
+            print(f"   ✅ Nájdených {len(items)} produktov.")
+            all_database[cat_name] = items
+            total_products += len(items)
+        else:
+            print("   ❌ Žiadne produkty (asi prázdna alebo iný typ stránky).")
+
+        # Slušnosť voči serveru - počkáme 1 sekundu
+        time.sleep(1)
+
+    # 3. Uložíme výsledok
+    print(f"\n==========================================")
+    print(f"HOTOVO! Stiahnutých spolu {total_products} produktov.")
+
+    output_filename = "lidl_data.json"
+    with open(output_filename, "w", encoding="utf-8") as f:
+        json.dump(all_database, f, ensure_ascii=False, indent=4)
+
+    print(f"Dáta uložené do súboru: {output_filename}")
 
 
 if __name__ == "__main__":
-    # URL (napr. Ovocie a Zelenina)
-    TEST_URL = "https://www.lidl.sk/c/ovocie-a-zelenina/a10060883"
-    produkty = scrape_lidl_category(TEST_URL)
+    main()

@@ -1,0 +1,4076 @@
+{
+    "adventny-kalendar": [
+        {
+            "name": "Pneumatické náradie",
+            "price": 12.99
+        },
+        {
+            "name": "Laserová vodováha s meracím pásmom PLLM 10 A1",
+            "price": 14.99
+        },
+        {
+            "name": "Dámska ľahká bunda",
+            "price": 12.99
+        },
+        {
+            "name": "Nosič pre dieťa Go4",
+            "price": 19.99
+        },
+        {
+            "name": "Stropné LED svietidlo",
+            "price": 33.99
+        },
+        {
+            "name": "Tvarovaná tyč na cvičenie",
+            "price": 19.99
+        },
+        {
+            "name": "Panvica z hliníkovej zliatiny, Ø 24 cm",
+            "price": 11.99
+        },
+        {
+            "name": "Drevený hudobný nástroj",
+            "price": 14.99
+        },
+        {
+            "name": "Plazmová rezačka PPS 40 C3",
+            "price": 149
+        },
+        {
+            "name": "Horná fréza POF 1200 E4",
+            "price": 39.99
+        },
+        {
+            "name": "Autonabíjačka s funkciou pomocného štartovania ULG 17 A1",
+            "price": 49.99
+        },
+        {
+            "name": "Kovový regál",
+            "price": 12.99
+        },
+        {
+            "name": "Detská kadernícka súprava Dyson",
+            "price": 49.99
+        },
+        {
+            "name": "Stolová vŕtačka PTBM 400 B1",
+            "price": 119
+        },
+        {
+            "name": "Aku reťazová píla PAKS 20-Li E5 – bez akumulátora",
+            "price": 69.99
+        },
+        {
+            "name": "Skrinka so zrkadlom Basel, 68,5 x 75,1 x 16,9 cm",
+            "price": 69.99
+        },
+        {
+            "name": "Drevená železnica s príslušenstvom",
+            "price": 24.9
+        },
+        {
+            "name": "Samonavíjacia vôdzka XL",
+            "price": 19.99
+        },
+        {
+            "name": "Uhlová brúska PWS 230 E5",
+            "price": 59.99
+        },
+        {
+            "name": "Aku vŕtací skrutkovač s príslušenstvom 12 V PPBSSA 12 A1",
+            "price": 119
+        },
+        {
+            "name": "Skrinka do kúpeľne Basel",
+            "price": 59.99
+        },
+        {
+            "name": "LED ručné svietidlo s powerbankou",
+            "price": 12.99
+        },
+        {
+            "name": "Železničná súprava City Express/Dinoland",
+            "price": 44.99
+        },
+        {
+            "name": "Dámsky kabát",
+            "price": 24.99
+        },
+        {
+            "name": "Nastaviteľný vidlicový kľúč/Kliešte na vodné čerpadlo/Kliešte",
+            "price": 11.99
+        },
+        {
+            "name": "Stropné LED svietidlo",
+            "price": 33.99
+        },
+        {
+            "name": "Nosič pre dieťa Go4",
+            "price": 19.99
+        },
+        {
+            "name": "Dámska ľahká bunda",
+            "price": 12.99
+        },
+        {
+            "name": "Laserová vodováha s meracím pásmom PLLM 10 A1",
+            "price": 14.99
+        },
+        {
+            "name": "Pneumatické náradie",
+            "price": 12.99
+        }
+    ],
+    "byvanie-a-nabytok-insp": [
+        {
+            "name": "Súprava balkónového nábytku Palma, 3-dielna",
+            "price": 199
+        },
+        {
+            "name": "Súprava na sedenie Malaga, 3-dielna, sivá",
+            "price": 199
+        },
+        {
+            "name": "Sklápacie kreslo",
+            "price": 29.99
+        },
+        {
+            "name": "Záhradné kreslo Miami",
+            "price": 49.99
+        },
+        {
+            "name": "Podložka na kreslo s vysokým operadlom Houston",
+            "price": 11.99
+        },
+        {
+            "name": "Komoda so 4 zásuvkami",
+            "price": 54.99
+        },
+        {
+            "name": "Stolná LED lampa",
+            "price": 26.99
+        },
+        {
+            "name": "Stojacia LED lampa",
+            "price": 29.99
+        },
+        {
+            "name": "Skrinka do kúpeľne Basel",
+            "price": 59.99
+        },
+        {
+            "name": "LED závesné svietidlo",
+            "price": 12.99
+        },
+        {
+            "name": "Detská stolička",
+            "price": 6.99
+        },
+        {
+            "name": "Stropné LED svietidlo s efektom hviezdnej oblohy",
+            "price": 34.99
+        },
+        {
+            "name": "Upínacia/Stolná LED lampa",
+            "price": 7.99
+        },
+        {
+            "name": "Stojacia LED lampa",
+            "price": 49.99
+        },
+        {
+            "name": "Sedacia súprava, 4-dielna, antracitová (diel 1/2)",
+            "price": 159
+        },
+        {
+            "name": "Deliaca priečka/regál Liverpool, diel 1/2",
+            "price": 19.99
+        },
+        {
+            "name": "Sedacia súprava, 4-dielna, antracitová (diel 2/2)",
+            "price": 169
+        },
+        {
+            "name": "Prešívaná prikrývka, 200 x 220 cm",
+            "price": 12.99
+        },
+        {
+            "name": "Letná páperová prikrývka, 140 x 200 cm",
+            "price": 39.99
+        },
+        {
+            "name": "Deliaca priečka/regál Liverpool, diel 2/2",
+            "price": 19.99
+        },
+        {
+            "name": "LED ručné svietidlo s powerbankou",
+            "price": 12.99
+        },
+        {
+            "name": "Bavlnený koberec, 140 x 200 cm",
+            "price": 14.99
+        },
+        {
+            "name": "Aku svietidlo pod skrinku",
+            "price": 9.99
+        },
+        {
+            "name": "Posteľná bielizeň z bavlny Renforcé, 200 x 220 cm",
+            "price": 21.99
+        },
+        {
+            "name": "Posteľná bielizeň z bavlny Renforcé, 200 x 220 cm",
+            "price": 29.99
+        },
+        {
+            "name": "Súprava regálových kociek, 3-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Skrinka do kúpeľne Corfu, 32 x 96 x 28 cm",
+            "price": 39.99
+        },
+        {
+            "name": "Skrinka na topánky, biela",
+            "price": 19.99
+        },
+        {
+            "name": "Vankúš, 70 x 90 cm",
+            "price": 5.99
+        },
+        {
+            "name": "Napínacia džersejová plachta, 140 – 160 x 200 cm",
+            "price": 4.99
+        },
+        {
+            "name": "Balkónová súprava Bari, 3-dielna",
+            "price": 199
+        },
+        {
+            "name": "LED svetelný pás, 10 m",
+            "price": 7.99
+        },
+        {
+            "name": "Balkónová súprava Tiros, 3-dielna",
+            "price": 199
+        },
+        {
+            "name": "Nástenné police, 3-dielna súprava",
+            "price": 4.99
+        },
+        {
+            "name": "Aku pracovné svietidlo PAS 4000 A1",
+            "price": 19.99
+        }
+    ],
+    "byvanie": [
+        {
+            "name": "Celoročná prikrývka, 140 x 200 cm",
+            "price": 22.99
+        },
+        {
+            "name": "Vežový sušiak na bielizeň Mixer 3",
+            "price": 34.99
+        },
+        {
+            "name": "Mop s vedrom H2PrO ONE Flat",
+            "price": 39.99
+        },
+        {
+            "name": "Súprava na umývanie podlahy Ultramax",
+            "price": 27.99
+        },
+        {
+            "name": "Meteostanica",
+            "price": 11.99
+        },
+        {
+            "name": "Napínacia džersejová plachta, 180 – 200 x 200 x 25 cm",
+            "price": 8.99
+        },
+        {
+            "name": "Napínacia džersejová plachta, 140 – 160 x 200 x 25 cm",
+            "price": 6.99
+        },
+        {
+            "name": "Napínacia džersejová plachta, 90 – 100 x 200 x 25 cm",
+            "price": 4.99
+        },
+        {
+            "name": "Deka, 150 x 200 cm",
+            "price": 7.99
+        }
+    ],
+    "cerstve-maso-a-ryby": [
+        {
+            "name": "Bravčové pliecko",
+            "price": 2.99
+        },
+        {
+            "name": "Kuracie stehná XXL",
+            "price": 2.79
+        },
+        {
+            "name": "Bravčový bôčik",
+            "price": 3.49
+        },
+        {
+            "name": "Mleté bravčové mäso XXL",
+            "price": 3.49
+        },
+        {
+            "name": "Plátky z bravčového karé XXL",
+            "price": 4.99
+        },
+        {
+            "name": "Bravčová krkovička",
+            "price": 4.19
+        },
+        {
+            "name": "Hovädzia nožina",
+            "price": 11.99
+        },
+        {
+            "name": "Losos atlantický",
+            "price": 1.49
+        },
+        {
+            "name": "Family Tray Tokyo sushi",
+            "price": 4.99
+        }
+    ],
+    "detsky-svet-insp": [
+        {
+            "name": "Detská hudobná hračka/Detská tabuľa",
+            "price": 7.99
+        },
+        {
+            "name": "Drevený hudobný nástroj",
+            "price": 9.99
+        },
+        {
+            "name": "Trhový stánok sedliacky dvor/Turnaj jazdeckých koní",
+            "price": 15.99
+        },
+        {
+            "name": "Plyšová hračka pre bábätká",
+            "price": 9.99
+        },
+        {
+            "name": "Drevená súprava na upratovanie/Žehliaca doska/Sušiak na bielizeň",
+            "price": 16.99
+        },
+        {
+            "name": "Elektronická pokladňa XL",
+            "price": 17.99
+        },
+        {
+            "name": "Stavebnica M",
+            "price": 9.99
+        },
+        {
+            "name": "Kaskadérske autíčka na diaľkové ovládanie",
+            "price": 19.99
+        },
+        {
+            "name": "Stavebnica Pokémon",
+            "price": 12.99
+        },
+        {
+            "name": "Auto na diaľkové ovládanie",
+            "price": 24.99
+        },
+        {
+            "name": "Stavebnica vozidlá M",
+            "price": 9.99
+        },
+        {
+            "name": "Poschodová garáž Útek pred pavúkom",
+            "price": 22.99
+        },
+        {
+            "name": "Drevená vzdelávacia Montessori veža",
+            "price": 69.99
+        },
+        {
+            "name": "Detský podsedák, 125 – 150 cm",
+            "price": 7.99
+        },
+        {
+            "name": "Detský stan Teepee",
+            "price": 27.99
+        },
+        {
+            "name": "Detský stan so šmýkačkou",
+            "price": 89.99
+        },
+        {
+            "name": "Detská autosedačka Ever Fix i-Size, 76 – 150 cm",
+            "price": 169
+        },
+        {
+            "name": "Domček pre bábiky s príslušenstvom",
+            "price": 29.99
+        },
+        {
+            "name": "Plyšová bábika BABY born Pink Love, 30 cm",
+            "price": 6.99
+        },
+        {
+            "name": "Drevená cestná súprava",
+            "price": 18.99
+        },
+        {
+            "name": "Hrací stan so šmýkačkou",
+            "price": 69.99
+        },
+        {
+            "name": "Detské drevené puzzle 3 v 1",
+            "price": 9.99
+        },
+        {
+            "name": "Veterinárna klinika",
+            "price": 59.99
+        },
+        {
+            "name": "Drevená kolíska/kočík pre bábiku",
+            "price": 22.99
+        },
+        {
+            "name": "Drevený vozík",
+            "price": 29.99
+        },
+        {
+            "name": "Detská hracia deka",
+            "price": 21.99
+        },
+        {
+            "name": "Bábika Charlene",
+            "price": 29.99
+        },
+        {
+            "name": "Kocka na lezenie",
+            "price": 29.99
+        },
+        {
+            "name": "Autodráha Slot Racing System 1 : 43",
+            "price": 49.99
+        },
+        {
+            "name": "Drevené odrážadlo/hojdací koník/podporný vozík",
+            "price": 19.99
+        },
+        {
+            "name": "Mäkká bábika Lena, 36 cm",
+            "price": 19.99
+        }
+    ],
+    "dielna-a-zahrada-insp": [
+        {
+            "name": "Strešný nosič",
+            "price": 59.99
+        },
+        {
+            "name": "Multifunkčné náradie",
+            "price": 4.99
+        },
+        {
+            "name": "Vkladacie dno do boxu Parkside",
+            "price": 4.99
+        },
+        {
+            "name": "Pneumatické náradie",
+            "price": 12.99
+        },
+        {
+            "name": "Zavlažovač EcoLine",
+            "price": 6.99
+        },
+        {
+            "name": "Box na malé súčiastky L, 2 kusy",
+            "price": 3.99
+        },
+        {
+            "name": "Organizér na drobnosti",
+            "price": 9.99
+        },
+        {
+            "name": "Kruhový vyrezávač/Súprava trysiek a elektród",
+            "price": 9.99
+        },
+        {
+            "name": "Vyvýšený záhon s odkladacou plochou Kompakt",
+            "price": 49.99
+        },
+        {
+            "name": "Súprava brúsnych papierov, 12-dielna",
+            "price": 4.99
+        },
+        {
+            "name": "Vyvýšený záhon s odkladacou plochou",
+            "price": 129
+        },
+        {
+            "name": "Multifunkčná sprcha s tyčou",
+            "price": 11.99
+        },
+        {
+            "name": "Nástenný organizér na náradie",
+            "price": 7.99
+        },
+        {
+            "name": "Odizolovacie multikliešte/Nožnice na káble",
+            "price": 9.99
+        },
+        {
+            "name": "Račňový skrutkovač s bitmi PSRB 31 A1",
+            "price": 4.99
+        },
+        {
+            "name": "Aku teplovzdušná pištoľ 20 V PHLGA 20-Li B1 – bez akumulátora",
+            "price": 12.99
+        },
+        {
+            "name": "Kruhový vyrezávač/Súprava trysiek a elektród",
+            "price": 5.99
+        },
+        {
+            "name": "Umývadlová batéria",
+            "price": 29.99
+        },
+        {
+            "name": "Dvojitá pokosová píla 600 mm",
+            "price": 34.99
+        },
+        {
+            "name": "Plynový gril Irvine s lávovými kameňmi",
+            "price": 79.99
+        },
+        {
+            "name": "Uhlová brúska PWS 115 C3",
+            "price": 24.99
+        },
+        {
+            "name": "Priama brúska PGS 500 C2",
+            "price": 29.99
+        },
+        {
+            "name": "Súprava frézovacích bitov PPFB 15 A1, 15-dielna",
+            "price": 19.99
+        },
+        {
+            "name": "Krížový líniový laser so statívom PKLL 10 B4",
+            "price": 29.99
+        },
+        {
+            "name": "Fréza na drážky plochých čapov PFDF 900 C3",
+            "price": 39.99
+        },
+        {
+            "name": "Ochranný poťah na autosedadlo",
+            "price": 8.99
+        },
+        {
+            "name": "Infračervený prístroj na meranie teploty PTI 380 C2",
+            "price": 14.99
+        },
+        {
+            "name": "Prenosný pracovný stôl s držiakom náradia",
+            "price": 69.99
+        },
+        {
+            "name": "Kliešťový multimeter PZM 2 B4/Hrotový multimeter PSM 2 B4",
+            "price": 7.99
+        },
+        {
+            "name": "Brúska na hrany PKS 250 A1",
+            "price": 19.99
+        },
+        {
+            "name": "Súprava bitov na račňu a skrutkovač, 43-dielna",
+            "price": 7.99
+        },
+        {
+            "name": "Súprava skrutkovačov s vymeniteľnými čepeľami na 1 000 V, 8-dielna",
+            "price": 9.99
+        },
+        {
+            "name": "Diamantový brúsny hrniec, 230 mm",
+            "price": 19.99
+        },
+        {
+            "name": "Plynový gril Memphis s 2 horákmi",
+            "price": 119
+        },
+        {
+            "name": "Merač hrúbky laku PLDM A1/Digitálny tachometer PDDM A1",
+            "price": 7.99
+        },
+        {
+            "name": "Súprava konektorových klieští PCZA 1801 B1, 1 801-dielna",
+            "price": 19.99
+        },
+        {
+            "name": "Aku skrutkovač na sadrokartón 20 V PTBSA 20-Li A1",
+            "price": 29.99
+        },
+        {
+            "name": "Nabíjačka autobatérií ULGD 5.0 E4",
+            "price": 14.99
+        },
+        {
+            "name": "Súprava kolíkových kľúčov, 16-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Digitálny uhlomer",
+            "price": 9.99
+        },
+        {
+            "name": "Aku tavná lepiaca pištoľ PHPA 4 C4/Aku gravírovačka PAGG 4 B2",
+            "price": 6.99
+        },
+        {
+            "name": "Olejové čerpadlo s tankovacou pištoľou USOP 50 A1",
+            "price": 44.99
+        },
+        {
+            "name": "Aku píla na konáre PAAS 12 A2 – bez akumulátora",
+            "price": 24.99
+        },
+        {
+            "name": "Gril na drevené uhlie Kansas s aktívnym prívodom vzduchu",
+            "price": 29.99
+        },
+        {
+            "name": "Keramický vykurovací ventilátor PKH 5000 A1",
+            "price": 79.99
+        },
+        {
+            "name": "Aku teplovzdušná pištoľ PHLGA 20-Li C2 – bez akumulátora",
+            "price": 24.99
+        },
+        {
+            "name": "Pásová brúska PBSD 900 A1",
+            "price": 49.99
+        },
+        {
+            "name": "Plynový gril s 2 horákmi",
+            "price": 69.99
+        },
+        {
+            "name": "Minikompresor UMK 10 E4",
+            "price": 16.99
+        },
+        {
+            "name": "Aku pásová píla 20 V PMBA 20-Li A1 – bez akumulátora",
+            "price": 39.99
+        },
+        {
+            "name": "Aku fréza na hrany PPAKF 12 A1 – bez akumulátora",
+            "price": 29.99
+        },
+        {
+            "name": "Plazmová rezačka PPS 40 C3",
+            "price": 79.99
+        },
+        {
+            "name": "Krimpovacie kliešte s príslušenstvom",
+            "price": 9.99
+        },
+        {
+            "name": "Solárny odpudzovač krtkov PSMS 1 A1",
+            "price": 8.99
+        },
+        {
+            "name": "Aku vŕtací skrutkovač PBSA 12 E4 – bez akumulátora",
+            "price": 24.99
+        },
+        {
+            "name": "Dvojitá brúska PDOS 200 C2",
+            "price": 24.99
+        },
+        {
+            "name": "Zváracia pištoľ na plasty PKSP 50 A1",
+            "price": 19.99
+        },
+        {
+            "name": "Brúsna stanica PSS 65 D1",
+            "price": 19.99
+        },
+        {
+            "name": "Elektrický axiálny fúkač lístia PPELB 1650 A1",
+            "price": 49.99
+        },
+        {
+            "name": "Súprava sponiek/klincov PAT 4",
+            "price": 1.99
+        },
+        {
+            "name": "Regulovateľná spájkovacia stanica PLS 48 D2",
+            "price": 12.99
+        },
+        {
+            "name": "Stolová vŕtačka PTBM 400 B1",
+            "price": 119
+        },
+        {
+            "name": "Elektrická reťazová píla PPEKS 2500 A1",
+            "price": 79.99
+        },
+        {
+            "name": "Plynový gril s 3 plameňmi",
+            "price": 169
+        },
+        {
+            "name": "Multifunkčný rebrík 3 v 1",
+            "price": 59.99
+        },
+        {
+            "name": "Skracovacia a pokosová píla PKS 1500 C4",
+            "price": 49.99
+        },
+        {
+            "name": "Kombinovaná brúska PSBS 240 C2",
+            "price": 64.99
+        },
+        {
+            "name": "Plazmová rezačka PPS 40 B3",
+            "price": 149
+        },
+        {
+            "name": "Aku teplovzdušná pištoľ PPHLGA 20-Li A2 – bez akumulátora",
+            "price": 49.99
+        },
+        {
+            "name": "Priamočiara kyvadlová píla PSTK 800 D3",
+            "price": 24.99
+        },
+        {
+            "name": "Aku krížový líniový laser 4 V PKLLP 360 B3",
+            "price": 29.99
+        }
+    ],
+    "do-dazda": [
+        {
+            "name": "Dievčenské nepremokavé nohavice",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenské nepremokavé nohavice",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenská nepremokavá bunda",
+            "price": 12.99
+        },
+        {
+            "name": "Dievčenská nepremokavá bunda",
+            "price": 6.99
+        },
+        {
+            "name": "Dámsky trenčkot",
+            "price": 24.99
+        },
+        {
+            "name": "Dámske džegínsy",
+            "price": 11.99
+        },
+        {
+            "name": "Dievčenské tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Chlapčenské tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske gumáky Chelsea",
+            "price": 14.99
+        },
+        {
+            "name": "Dáždnik",
+            "price": 4.99
+        }
+    ],
+    "hracky-pod-stromcek": [
+        {
+            "name": "Detská drevená kuchynka",
+            "price": 39.99
+        },
+        {
+            "name": "Drevený domček pre bábiky",
+            "price": 29.99
+        },
+        {
+            "name": "Drevený nábytok do domčeka pre bábiky",
+            "price": 7.99
+        },
+        {
+            "name": "Kočík pre bábiky Xeo",
+            "price": 99.99
+        },
+        {
+            "name": "Detský drevený pracovný stôl",
+            "price": 59.99
+        },
+        {
+            "name": "Detská kuchynka/Detský pracovný stôl",
+            "price": 55.99
+        },
+        {
+            "name": "Obojstranná stojaca tabuľa",
+            "price": 27.99
+        },
+        {
+            "name": "Drevená železničná súprava L",
+            "price": 44.99
+        },
+        {
+            "name": "Detská drevená kuchynka",
+            "price": 39.99
+        },
+        {
+            "name": "Detský drevený stôl na líčenie",
+            "price": 39.99
+        },
+        {
+            "name": "Elektrická lokomotíva so svetlom a zvukom",
+            "price": 8.99
+        },
+        {
+            "name": "Drevený domček pre bábiky XXL",
+            "price": 34.99
+        },
+        {
+            "name": "Drevené hračkárske potraviny",
+            "price": 4.99
+        },
+        {
+            "name": "Detský pracovný stôl",
+            "price": 29.99
+        },
+        {
+            "name": "Elektronické klávesy PSR-F52",
+            "price": 79.99
+        },
+        {
+            "name": "Dyson© Detský vysávač",
+            "price": 22.99
+        },
+        {
+            "name": "Detský stôl s 2 stoličkami",
+            "price": 34.99
+        },
+        {
+            "name": "Detský stôl s 2 stoličkami",
+            "price": 34.99
+        },
+        {
+            "name": "Detský regál",
+            "price": 19.99
+        },
+        {
+            "name": "Drevená hračka na rozvoj motoriky",
+            "price": 5.99
+        },
+        {
+            "name": "Detská hracia deka",
+            "price": 21.99
+        },
+        {
+            "name": "Stavebnica Clippy L",
+            "price": 34.99
+        },
+        {
+            "name": "Elektronická pokladňa XL",
+            "price": 17.99
+        },
+        {
+            "name": "Magnetická stavebnica",
+            "price": 9.99
+        },
+        {
+            "name": "Autodráha Slot Racing System 1 : 43",
+            "price": 49.99
+        },
+        {
+            "name": "Hračkárske náradie",
+            "price": 7.99
+        },
+        {
+            "name": "Drevená cestná súprava",
+            "price": 15.99
+        },
+        {
+            "name": "Stavebnica Pokémon",
+            "price": 12.99
+        },
+        {
+            "name": "Vlak na diaľkové ovládanie Premium",
+            "price": 9.99
+        },
+        {
+            "name": "Hlava bábiky Charlene Super Model na česanie a líčenie",
+            "price": 27.99
+        },
+        {
+            "name": "Stavebnica M",
+            "price": 9.99
+        },
+        {
+            "name": "Drevená stavebnica",
+            "price": 7.99
+        },
+        {
+            "name": "Stavebné vozidlo na diaľkové ovládanie",
+            "price": 29.99
+        },
+        {
+            "name": "Bábika Cutie Reveal",
+            "price": 19.99
+        },
+        {
+            "name": "Drevená hračka",
+            "price": 2.99
+        },
+        {
+            "name": "Železničná súprava farma/dinosaury",
+            "price": 15.99
+        },
+        {
+            "name": "Stavebnica železnica",
+            "price": 54.99
+        },
+        {
+            "name": "Železnica Clippy",
+            "price": 59.99
+        },
+        {
+            "name": "Hojdačka, 110 cm",
+            "price": 19.99
+        },
+        {
+            "name": "Drevené hry 10 v 1",
+            "price": 15.99
+        },
+        {
+            "name": "Detský stan Teepee",
+            "price": 27.99
+        },
+        {
+            "name": "Náučná motorická hračka",
+            "price": 3.49
+        },
+        {
+            "name": "Drevená motorická hračka",
+            "price": 7.99
+        },
+        {
+            "name": "Stavebnica L",
+            "price": 25.99
+        },
+        {
+            "name": "Drevený hudobný nástroj",
+            "price": 9.99
+        },
+        {
+            "name": "Plyšové zvieratko, 50 cm",
+            "price": 7.99
+        },
+        {
+            "name": "Nákupný vozík",
+            "price": 19.99
+        },
+        {
+            "name": "Drevený vlak",
+            "price": 3.49
+        },
+        {
+            "name": "Autíčka",
+            "price": 4.99
+        },
+        {
+            "name": "Rúra na pečenie",
+            "price": 17.99
+        },
+        {
+            "name": "Hračkársky upratovací vozík s metlou/vysávač",
+            "price": 17.99
+        },
+        {
+            "name": "Drevená hra Montessori",
+            "price": 6.99
+        },
+        {
+            "name": "Železničná súprava",
+            "price": 29.99
+        },
+        {
+            "name": "Detská hracia ošetrovňa pre bábätká",
+            "price": 44.99
+        },
+        {
+            "name": "Domček pre domáce zvieratko",
+            "price": 19.99
+        },
+        {
+            "name": "3D LED puzzle stavba",
+            "price": 15.99
+        },
+        {
+            "name": "Drevená stavebnica",
+            "price": 5.99
+        },
+        {
+            "name": "Detský stan na hranie s tunelom",
+            "price": 12.99
+        },
+        {
+            "name": "Drevená balančná hojdačka",
+            "price": 32.99
+        },
+        {
+            "name": "Gitara",
+            "price": 64.99
+        },
+        {
+            "name": "Plyšová hračka pre bábätká",
+            "price": 9.99
+        },
+        {
+            "name": "Veža z kociek",
+            "price": 4.99
+        },
+        {
+            "name": "Mestská transformačná pretekárska veža / Akčná skokanská dráha 8",
+            "price": 39.99
+        },
+        {
+            "name": "Obojstranná hra labyrint",
+            "price": 9.99
+        },
+        {
+            "name": "Experimentálna súprava SQUISHY MAKER - Glow In The Dark",
+            "price": 17.99
+        },
+        {
+            "name": "Bábika Piccolina First Baby",
+            "price": 14.99
+        },
+        {
+            "name": "Nakladací žeriav, 100 cm",
+            "price": 24.99
+        },
+        {
+            "name": "Detský fotoaparát s hrami a hudbou",
+            "price": 29.99
+        },
+        {
+            "name": "Hračkárska pokladňa/kaviareň",
+            "price": 14.99
+        },
+        {
+            "name": "Furby Furblet",
+            "price": 9.99
+        },
+        {
+            "name": "Trhový stánok sedliacky dvor/Turnaj jazdeckých koní",
+            "price": 15.99
+        },
+        {
+            "name": "Prenosná krabička",
+            "price": 9.99
+        },
+        {
+            "name": "Poschodová garáž Útek pred pavúkom",
+            "price": 22.99
+        },
+        {
+            "name": "Gabinin kúzelný domček zmrzlináreň/kuchyňa",
+            "price": 39.99
+        },
+        {
+            "name": "Modelárska súprava Supersport",
+            "price": 24.99
+        },
+        {
+            "name": "3D Puzzle",
+            "price": 24.99
+        }
+    ],
+    "jesenna-moda-pre-damy-a-panov": [
+        {
+            "name": "Dámska bunda",
+            "price": 22.99
+        },
+        {
+            "name": "Dámska prešívaná bunda",
+            "price": 16.99
+        },
+        {
+            "name": "Dámska minisukňa",
+            "price": 14.99
+        },
+        {
+            "name": "Dámska saténová blúzka",
+            "price": 8.99
+        },
+        {
+            "name": "Dámsky rolák",
+            "price": 16.99
+        },
+        {
+            "name": "Dámske tvídové sako",
+            "price": 18.99
+        },
+        {
+            "name": "Dámska tvídová minisukňa",
+            "price": 9.99
+        },
+        {
+            "name": "Náhrdelník s príveskom Cor",
+            "price": 7.99
+        },
+        {
+            "name": "Dámsky kabát",
+            "price": 28.99
+        },
+        {
+            "name": "Dámske rifle „Super Skinny Fit\" s vysokým pásom",
+            "price": 16.99
+        },
+        {
+            "name": "Dámske rifle „Super Skinny Fit\"",
+            "price": 19.99
+        },
+        {
+            "name": "Dámske ponožky, 7 párov",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske formujúce tielko",
+            "price": 14.99
+        },
+        {
+            "name": "Dámske tielko, 3 kusy",
+            "price": 12.99
+        },
+        {
+            "name": "Pánsky vianočný pulóver",
+            "price": 7.99
+        },
+        {
+            "name": "Pánska menčestrová vesta",
+            "price": 16.99
+        },
+        {
+            "name": "Pánsky pletený pulóver",
+            "price": 14.99
+        },
+        {
+            "name": "Pánske pracovné ponožky z biobavlny, 3 páry",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske rifle „Slim Fit“",
+            "price": 17.99
+        },
+        {
+            "name": "Pánska flaušová bunda",
+            "price": 18.99
+        },
+        {
+            "name": "Pánska bunda XXL",
+            "price": 22.99
+        },
+        {
+            "name": "Pánska prešívaná bunda",
+            "price": 27.99
+        },
+        {
+            "name": "Pánske ponožky, 5 párov",
+            "price": 6.99
+        }
+    ],
+    "kuchyna-a-domacnost-insp": [
+        {
+            "name": "Forma na bábovku",
+            "price": 14.99
+        },
+        {
+            "name": "Súprava termopohárov Tavolino",
+            "price": 7.99
+        },
+        {
+            "name": "Popisovače, 36 kusov",
+            "price": 9.99
+        },
+        {
+            "name": "Naberačka na tortu/Krájač na tortu",
+            "price": 6.99
+        },
+        {
+            "name": "Forma na koláč so skleneným dnom, Ø 12 cm",
+            "price": 9.99
+        },
+        {
+            "name": "Odstraňovač žmolkov GCA2000/80",
+            "price": 8.49
+        },
+        {
+            "name": "Súprava dóz/koreničiek",
+            "price": 8.99
+        },
+        {
+            "name": "Vaflovač s vymeniteľnými platňami SWEW 750 D4/SOWEW 750 D4",
+            "price": 24.99
+        },
+        {
+            "name": "Čistič na okná",
+            "price": 4.99
+        },
+        {
+            "name": "Mop na podlahy",
+            "price": 9.99
+        },
+        {
+            "name": "Fritéza SFT 1900 A1",
+            "price": 39.99
+        },
+        {
+            "name": "Teplovzdušná fritéza, 4 l",
+            "price": 59.99
+        },
+        {
+            "name": "Príborová súprava z nehrdzavejúcej ocele, 60-dielna",
+            "price": 37.99
+        },
+        {
+            "name": "Súprava servírovacích tanierov/Dóza na sušienky",
+            "price": 4.99
+        },
+        {
+            "name": "Automatický kávovar s napeňovačom mlieka VeroCup TIE20109",
+            "price": 299
+        }
+    ],
+    "lego": [
+        {
+            "name": "77244 Pretekárske auto Mercedes-AMG F1® W15",
+            "price": 18.99
+        },
+        {
+            "name": "42202 Motocykel Ducati Panigale V4 S",
+            "price": 159
+        },
+        {
+            "name": "42205 Chevrolet Corvette Stingray",
+            "price": 44.99
+        },
+        {
+            "name": "77245 Pretekárske auto Aston Martin Aramco F1® AMR24",
+            "price": 27.99
+        },
+        {
+            "name": "75405 Hviezdny krížnik Home One",
+            "price": 54.99
+        },
+        {
+            "name": "42204 Rýchlo a zbesilo Toyota Supra MK4",
+            "price": 44.99
+        },
+        {
+            "name": "77243 Pretekárske auto Oracle Red Bull Racing RB20 F1®",
+            "price": 18.99
+        },
+        {
+            "name": "60316 Policajná stanica",
+            "price": 47.99
+        },
+        {
+            "name": "76830 Vesmírna naháňačka s kyklopom",
+            "price": 19.99
+        },
+        {
+            "name": "60337 Expresný vláčik",
+            "price": 139
+        },
+        {
+            "name": "Úložný box, 25 x 37,5 x 18 cm",
+            "price": 24.99
+        },
+        {
+            "name": "Fľaša na pitie, 0,5 l",
+            "price": 13.99
+        },
+        {
+            "name": "Desiatová súprava Harry Potter, 2-dielna",
+            "price": 10.99
+        },
+        {
+            "name": "Školská taška s príslušenstvom, 3-dielna súprava",
+            "price": 39.99
+        },
+        {
+            "name": "Detský ruksak",
+            "price": 15.99
+        },
+        {
+            "name": "42624 Útulné chatky na dobrodružnom tábore",
+            "price": 32.99
+        },
+        {
+            "name": "10328 Kytica ruží",
+            "price": 44.99
+        },
+        {
+            "name": "77048 Kapp´n a plavba na ostrov",
+            "price": 26.99
+        },
+        {
+            "name": "77050 Nook’s Cranny a dom Rosie",
+            "price": 54.99
+        },
+        {
+            "name": "31148 Retro kolieskové korčule",
+            "price": 21.99
+        },
+        {
+            "name": "76280 Spider-Man vs. Sandman: Posledný súboj",
+            "price": 27.99
+        },
+        {
+            "name": "60431 Prieskumné vesmírne vozidlo a mimozemský život",
+            "price": 21.99
+        },
+        {
+            "name": "75372 Bojový balíček Klonového vojaka a Bojového droida",
+            "price": 21.99
+        },
+        {
+            "name": "21254 Korytnačí domček na pláži",
+            "price": 18.99
+        },
+        {
+            "name": "11036 Tvorivé vozidlá",
+            "price": 39.99
+        },
+        {
+            "name": "60408 Kamión na prepravu áut so športiakmi",
+            "price": 74.99
+        },
+        {
+            "name": "42166 NEOM McLaren Extreme E Race Car",
+            "price": 19.99
+        },
+        {
+            "name": "76922 Pretekárske autá BMW M4 GT3 a BMW M Hybrid V8",
+            "price": 37.99
+        },
+        {
+            "name": "31208 Hokusai – Veľká vlna",
+            "price": 86.99
+        },
+        {
+            "name": "31149 Kvety v krhle",
+            "price": 21.99
+        },
+        {
+            "name": "76433 Mandragora",
+            "price": 54.99
+        },
+        {
+            "name": "10421 Nákladiak s abecedou",
+            "price": 29.99
+        },
+        {
+            "name": "31151 T-Rex",
+            "price": 44.99
+        },
+        {
+            "name": "71806 Coleov živelný zemský robot",
+            "price": 14.99
+        },
+        {
+            "name": "77049 Návšteva u Isabelle",
+            "price": 29.99
+        },
+        {
+            "name": "10329 Miniatúrne rastliny",
+            "price": 43.99
+        },
+        {
+            "name": "76282 Rocket a malý Groot",
+            "price": 44.99
+        },
+        {
+            "name": "71808 Kaiov živelný ohnivý robot",
+            "price": 21.99
+        },
+        {
+            "name": "42165 Mercedes-AMG F1 W14 E Performance Pull-Back",
+            "price": 19.99
+        },
+        {
+            "name": "75375 Millennium Falcon™",
+            "price": 69.99
+        },
+        {
+            "name": "42169 NEOM McLaren Formula E Race Car",
+            "price": 39.99
+        },
+        {
+            "name": "71456 Korytnačia dodávka pani Castillovej",
+            "price": 34.99
+        },
+        {
+            "name": "10422 Vesmírne dobrodružstvo s raketoplánom 3 v 1",
+            "price": 49.99
+        },
+        {
+            "name": "21252 Zbrojnica",
+            "price": 13.99
+        },
+        {
+            "name": "10281 Bonsaj",
+            "price": 39.99
+        },
+        {
+            "name": "40460 Ruže",
+            "price": 10.99
+        },
+        {
+            "name": "71806 Coleov živelný zemský robot",
+            "price": 13.99
+        },
+        {
+            "name": "Obedová súprava, 2-dielna",
+            "price": 9.99
+        },
+        {
+            "name": "11205 Sladká hora pokušenia a mačacia záhrada",
+            "price": 37.99
+        },
+        {
+            "name": "10797 Gabby a jej párty izba",
+            "price": 36.99
+        },
+        {
+            "name": "10788 Gabinin kúzelný domček",
+            "price": 57.99
+        },
+        {
+            "name": "10913 Box s kockami",
+            "price": 19.99
+        },
+        {
+            "name": "10440 Hojdací a skladací strom",
+            "price": 11.99
+        },
+        {
+            "name": "71838 Kai a preteky na motorke",
+            "price": 6.99
+        },
+        {
+            "name": "60455 Naháňačka na policajnej motorke",
+            "price": 6.99
+        },
+        {
+            "name": "40725 Rozkvitnuté čerešne",
+            "price": 10.99
+        },
+        {
+            "name": "10311 Orchidea",
+            "price": 34.99
+        },
+        {
+            "name": "77054 Leif, karavan a záhradkársky obchod",
+            "price": 21.99
+        },
+        {
+            "name": "77055 Obchod s oblečením Able Sisters",
+            "price": 29.99
+        },
+        {
+            "name": "60462 Remix: Helikoptéra, hasičské auto a ponorka",
+            "price": 42.99
+        },
+        {
+            "name": "60443 Zastávka v F1® a Pit Crew s autom Ferrari",
+            "price": 21.99
+        },
+        {
+            "name": "71491 Mateo a akčné pretekárske auto Z-Blob",
+            "price": 37.99
+        },
+        {
+            "name": "71497 Cooperov tigrí robot a Zerov hot rod",
+            "price": 74.99
+        },
+        {
+            "name": "60423 Električka a zastávka v centre mesta",
+            "price": 64.99
+        },
+        {
+            "name": "76446 Dobrodružstvo v Rytierskom autobuse",
+            "price": 53.99
+        },
+        {
+            "name": "71489 Cooperovo lietadlo v podobe herného ovládača",
+            "price": 13.99
+        },
+        {
+            "name": "10353 Williams Racing FW14B a Nigel Mansell",
+            "price": 59.99
+        },
+        {
+            "name": "76969 Dinosaurie fosílie: Lebka triceratopsa",
+            "price": 32.99
+        },
+        {
+            "name": "77071 Supply Llama",
+            "price": 29.99
+        },
+        {
+            "name": "21062 Fontána di Trevi",
+            "price": 129
+        },
+        {
+            "name": "10428 Veľký interaktívny komunitný vláčik",
+            "price": 109
+        },
+        {
+            "name": "43270 Vaiana a dobrodružstvo na kanoe",
+            "price": 44.99
+        },
+        {
+            "name": "76428 Hagridova chatrč: Nečakaná návšteva",
+            "price": 54.99
+        },
+        {
+            "name": "76443 Hagrid™ a Harry na motorke",
+            "price": 37.99
+        },
+        {
+            "name": "10359 Záhrada s fontánou",
+            "price": 74.99
+        },
+        {
+            "name": "10327 Duna: Atreides Royal Ornithopter",
+            "price": 189
+        },
+        {
+            "name": "10362 Francúzska kaviareň",
+            "price": 59.99
+        },
+        {
+            "name": "10363 Lietajúci stroj Leonarda da Vinciho",
+            "price": 44.99
+        },
+        {
+            "name": "41748 Komunitné stredisko v mestečku Heartlake",
+            "price": 169
+        },
+        {
+            "name": "31170 Divoké zviera: Ružový plameniak",
+            "price": 25.99
+        },
+        {
+            "name": "21270 Dom kravotrávok",
+            "price": 39.99
+        },
+        {
+            "name": "71830 Kaiov búrkový jazdec a drak",
+            "price": 37.99
+        },
+        {
+            "name": "42652 Domček priateľstva na strome",
+            "price": 73.99
+        },
+        {
+            "name": "42672 Kreatívny plážový a cestovný kufor",
+            "price": 21.99
+        },
+        {
+            "name": "42663 Dobrodružstvo s karavanom priateľstva",
+            "price": 42.99
+        },
+        {
+            "name": "42669 Dom včelárov a kvetinová záhrada",
+            "price": 74.99
+        },
+        {
+            "name": "21273 Balón v podobe Ghasta a útok na dedinu",
+            "price": 54.99
+        },
+        {
+            "name": "60447 Terénne horské nákladné auto 4x4",
+            "price": 13.99
+        },
+        {
+            "name": "71834 Zaneov ultrakombo robot",
+            "price": 74.99
+        },
+        {
+            "name": "71836 Drak sústredenia Arc",
+            "price": 74.99
+        },
+        {
+            "name": "11199 Spideyho tím a záchrana dinosaurov s truckom",
+            "price": 21.99
+        },
+        {
+            "name": "71831 Chrám nindžov Spinjitzu",
+            "price": 29.99
+        },
+        {
+            "name": "11200 Spidey, Gobby a bitka raptorov v základni na strome",
+            "price": 39.99
+        },
+        {
+            "name": "75403 Grogu™ vo vznášajúcom sa kočíku",
+            "price": 74.99
+        },
+        {
+            "name": "77248 Pretekárske auto BWT Alpine F1® Team A524",
+            "price": 18.99
+        },
+        {
+            "name": "75402 ARC-170 Starfighter™",
+            "price": 54.99
+        },
+        {
+            "name": "75404 Útočná loď triedy Acclamator",
+            "price": 37.99
+        },
+        {
+            "name": "72034 Mario Kart™ – Baby Mario vs. Baby Luigi",
+            "price": 21.99
+        },
+        {
+            "name": "76313 Logo MARVEL a minifigúrky",
+            "price": 74.99
+        },
+        {
+            "name": "72036 Mario Kart™ – Baby Peach a sada Grand Prix",
+            "price": 59.99
+        },
+        {
+            "name": "72035 Mario Kart™ – Toad a jeho garáž",
+            "price": 29.99
+        },
+        {
+            "name": "42154 2022 Ford GT",
+            "price": 99.99
+        },
+        {
+            "name": "42200 Monster Jam™ ThunderROARus™ s naťahovacím motorom",
+            "price": 19.99
+        },
+        {
+            "name": "42201 Hlbokomorská výskumná ponorka",
+            "price": 29.99
+        },
+        {
+            "name": "31151 T-Rex + Dinosaury vo vajíčku + Diamantový obrázok Dinosaurus",
+            "price": 49.99
+        },
+        {
+            "name": "Hračky pre fanúšikov Vesmíru",
+            "price": 89.99
+        }
+    ],
+    "lidl-plus-zlavy": [
+        {
+            "name": "Monsieur Cuisine compact SMCC 1100 A1",
+            "price": 249
+        },
+        {
+            "name": "Keyboard",
+            "price": 29.99
+        },
+        {
+            "name": "Súprava nástrčných kľúčov, 216-dielna",
+            "price": 79.99
+        },
+        {
+            "name": "Vysávač na mokré a suché vysávanie PWD 25 C4",
+            "price": 59.99
+        },
+        {
+            "name": "Airstyler 5 v 1",
+            "price": 32.99
+        },
+        {
+            "name": "Čistička vzduchu LLK 19 A1 SOLK 19 A1",
+            "price": 44.99
+        }
+    ],
+    "moda-insp": [
+        {
+            "name": "Dámske tehotenské rifľové šortky",
+            "price": 5.99
+        },
+        {
+            "name": "Náhrdelník s príveskom Cor",
+            "price": 7.99
+        },
+        {
+            "name": "Dievčenské tepláky",
+            "price": 11.99
+        },
+        {
+            "name": "Dámske krátke legíny Premium",
+            "price": 4.99
+        },
+        {
+            "name": "Pánske cargo nohavice, olivová",
+            "price": 24.99
+        },
+        {
+            "name": "Dievčenské tepláky, 2 kusy",
+            "price": 5.99
+        },
+        {
+            "name": "Pánska termobunda",
+            "price": 24.99
+        },
+        {
+            "name": "Dámske funkčné capri legíny",
+            "price": 3.99
+        },
+        {
+            "name": "Dievčenské pyžamo",
+            "price": 7.99
+        },
+        {
+            "name": "Dámska vesta",
+            "price": 14.99
+        },
+        {
+            "name": "Dámske úpletové šaty",
+            "price": 14.99
+        },
+        {
+            "name": "Náramok Plura",
+            "price": 9.99
+        },
+        {
+            "name": "Dámske termorifle",
+            "price": 14.99
+        },
+        {
+            "name": "Dievčenské termopančuchy",
+            "price": 4.49
+        },
+        {
+            "name": "Pánska bunda",
+            "price": 21.99
+        },
+        {
+            "name": "Náramok s krížom Crux",
+            "price": 7.99
+        },
+        {
+            "name": "Chlapčenský zimný overal pre bábätká",
+            "price": 19.99
+        },
+        {
+            "name": "Chlapčenské termopančuchy",
+            "price": 4.49
+        },
+        {
+            "name": "Pánske ponožky, 5 párov",
+            "price": 6.99
+        },
+        {
+            "name": "Chlapčenské termoponožky, 2 páry",
+            "price": 3.99
+        },
+        {
+            "name": "Dievčenská zimná bunda",
+            "price": 19.99
+        },
+        {
+            "name": "Pánske boxerky XXL, 3 kusy",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenské body pre bábätká z biobavlny, 5 kusov",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenský zimný overal pre bábätká",
+            "price": 19.99
+        },
+        {
+            "name": "Dámska vesta",
+            "price": 13.99
+        },
+        {
+            "name": "Pánska plyšová vesta",
+            "price": 14.99
+        },
+        {
+            "name": "Náušnice Elsie",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenská nepremokavá bunda",
+            "price": 8.99
+        },
+        {
+            "name": "Dievčenské lyžiarske nohavice",
+            "price": 14.99
+        },
+        {
+            "name": "Detský zimný overal",
+            "price": 21.99
+        },
+        {
+            "name": "Náušnice",
+            "price": 4.99
+        },
+        {
+            "name": "Náhrdelník s krížom Damaris",
+            "price": 7.99
+        },
+        {
+            "name": "Dámske legíny",
+            "price": 4.99
+        },
+        {
+            "name": "Dámske krátke legíny Premium",
+            "price": 4.99
+        },
+        {
+            "name": "Náušnice Jona",
+            "price": 9.99
+        },
+        {
+            "name": "Dámska funkčná bunda",
+            "price": 9.99
+        },
+        {
+            "name": "Náramok Alexis s príveskom v tvare srdca",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenské lyžiarske nohavice",
+            "price": 6.99
+        }
+    ],
+    "moda": [
+        {
+            "name": "Dámske legíny, 2 kusy",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske teplákové šaty",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske montérky",
+            "price": 12.99
+        },
+        {
+            "name": "Pánske montérky",
+            "price": 14.99
+        },
+        {
+            "name": "Dámske termolegíny/termopančuchy",
+            "price": 2.99
+        },
+        {
+            "name": "Pánske boxerky, 2 kusy",
+            "price": 3.99
+        },
+        {
+            "name": "Dámske tričko s dlhým rukávom",
+            "price": 4.49
+        },
+        {
+            "name": "Pánske ponožky, 7 párov",
+            "price": 4.99
+        },
+        {
+            "name": "Dámske ponožky, 7 párov",
+            "price": 4.99
+        },
+        {
+            "name": "Dámske legíny, 2 kusy",
+            "price": 5.99
+        },
+        {
+            "name": "Pánske tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske tričko s dlhým rukávom, 2 kusy",
+            "price": 7.99
+        },
+        {
+            "name": "Tričko s 3/4 rukávom, 2 kusy",
+            "price": 7.99
+        },
+        {
+            "name": "Pánske pyžamo",
+            "price": 8.99
+        },
+        {
+            "name": "Dámske legíny v imitácii kože",
+            "price": 8.99
+        },
+        {
+            "name": "Pánske boxerky, 5 kusov",
+            "price": 9.99
+        },
+        {
+            "name": "Dámsky pletený pulóver",
+            "price": 9.99
+        },
+        {
+            "name": "Pánska mikina",
+            "price": 9.99
+        },
+        {
+            "name": "Dámske rifle „Super Skinny Fit\"",
+            "price": 11.99
+        },
+        {
+            "name": "Pánske rifle „Slim Fit“",
+            "price": 12.99
+        },
+        {
+            "name": "Pánske strečové montérky",
+            "price": 12.99
+        },
+        {
+            "name": "Dámske rebrované pletené šaty",
+            "price": 12.99
+        },
+        {
+            "name": "Dámska tepláková súprava",
+            "price": 12.99
+        },
+        {
+            "name": "Pánske montérky",
+            "price": 16.99
+        }
+    ],
+    "novinky-v-sortimente": [
+        {
+            "name": "Celozrnný chlieb",
+            "price": 2.49
+        },
+        {
+            "name": "Vianočný syr kapor",
+            "price": 4.99
+        },
+        {
+            "name": "Čokoládové pralinky",
+            "price": 3.49
+        },
+        {
+            "name": "Hydrate10 Vitamínový nápoj",
+            "price": 0.99
+        },
+        {
+            "name": "Čerstvá šťava z ananásu",
+            "price": 2.99
+        },
+        {
+            "name": "Wilkinson Holiaci strojček",
+            "price": 4.15
+        },
+        {
+            "name": "Colgate Ústna voda",
+            "price": 3.95
+        },
+        {
+            "name": "Dr. Oetker Poleva",
+            "price": 0.89
+        },
+        {
+            "name": "Long Chips",
+            "price": 1.29
+        },
+        {
+            "name": "Hot Bitterol",
+            "price": 2.55
+        },
+        {
+            "name": "Skittles Fruits",
+            "price": 0.79
+        },
+        {
+            "name": "Palmolive Sprchovací gél",
+            "price": 3.99
+        }
+    ],
+    "ovocie-a-zelenina": [
+        {
+            "name": "Pomaranče",
+            "price": 0.99
+        },
+        {
+            "name": "Čučoriedky",
+            "price": 3.39
+        },
+        {
+            "name": "Ružové hrozno bezjadierkové",
+            "price": 1.59
+        },
+        {
+            "name": "Kaki",
+            "price": 0.49
+        },
+        {
+            "name": "Zrelé mango",
+            "price": 1.19
+        },
+        {
+            "name": "Koktejlové paradajky strapcové",
+            "price": 1.99
+        },
+        {
+            "name": "Cibuľa",
+            "price": 1.45
+        },
+        {
+            "name": "Šalátové uhorky",
+            "price": 0.69
+        },
+        {
+            "name": "Biela kapusta",
+            "price": 0.49
+        },
+        {
+            "name": "Šalátové srdiečka",
+            "price": 0.99
+        }
+    ],
+    "parkside": [
+        {
+            "name": "Pánske montérky na traky s podšívkou",
+            "price": 17.99
+        },
+        {
+            "name": "Pánske montérky s podšívkou",
+            "price": 14.99
+        },
+        {
+            "name": "Uhlová brúska PWS 125 I9",
+            "price": 29.99
+        },
+        {
+            "name": "Súprava frézovacích bitov PFB 30 A1, 30-dielna",
+            "price": 29.99
+        },
+        {
+            "name": "Kliešte na slepé nity PBNZ 4 E3, 110-dielna súprava",
+            "price": 6.99
+        },
+        {
+            "name": "Horná fréza POF 1200 F4",
+            "price": 39.99
+        },
+        {
+            "name": "Skracovacia a pokosová píla PZKS 254 A1",
+            "price": 169
+        },
+        {
+            "name": "Súprava nástrčných kľúčov, 216-dielna",
+            "price": 79.99
+        },
+        {
+            "name": "Priama brúska PGS 500 B2",
+            "price": 19.99
+        },
+        {
+            "name": "Priamočiara kyvadlová píla PSTD 800 G6",
+            "price": 29.99
+        },
+        {
+            "name": "Súprava skrutkovačov a bitov, 101-dielna",
+            "price": 19.99
+        },
+        {
+            "name": "Súprava očko-vidlicových kľúčov",
+            "price": 12.99
+        },
+        {
+            "name": "Súprava dlát, 5-dielna súprava",
+            "price": 9.99
+        },
+        {
+            "name": "Račňový skrutkovač s bitmi, 43-dielna súprava",
+            "price": 9.99
+        },
+        {
+            "name": "Výškovo nastaviteľný podstavec",
+            "price": 24.99
+        },
+        {
+            "name": "Súprava vrtákov",
+            "price": 4.99
+        },
+        {
+            "name": "Rýchloupínacie zveráky",
+            "price": 7.99
+        },
+        {
+            "name": "Aku pracovné LED svietidlo s nabíjacou stanicou",
+            "price": 12.99
+        },
+        {
+            "name": "Súprava HSS špirálových vrtákov",
+            "price": 9.99
+        },
+        {
+            "name": "Kováčska nákova",
+            "price": 24.99
+        },
+        {
+            "name": "Súprava magnetických líšt/misiek",
+            "price": 4.99
+        },
+        {
+            "name": "Sortiment matíc",
+            "price": 4.99
+        },
+        {
+            "name": "Obojstranný organizér",
+            "price": 5.99
+        },
+        {
+            "name": "Skrutky do drevotriesky",
+            "price": 4.99
+        },
+        {
+            "name": "Pánska košeľová bunda",
+            "price": 16.99
+        },
+        {
+            "name": "Pánske termotričko s dlhým rukávom",
+            "price": 5.99
+        },
+        {
+            "name": "Pánska flísová bunda",
+            "price": 14.99
+        },
+        {
+            "name": "Pánske strečové montérky s podšívkou",
+            "price": 19.99
+        },
+        {
+            "name": "Pánske boxerky, 2 kusy",
+            "price": 4.99
+        },
+        {
+            "name": "Pánske športové ponožky, 2 páry",
+            "price": 2.99
+        },
+        {
+            "name": "Pánske pracovné ponožky z biobavlny, 3 páry",
+            "price": 6.99
+        }
+    ],
+    "posledna-sanca": [
+        {
+            "name": "Mestský elektrobicykel s prehadzovačkou Shimano CUES X.3",
+            "price": 899
+        },
+        {
+            "name": "Automatický kávovar s napeňovačom mlieka VeroCup TIE20109",
+            "price": 299
+        },
+        {
+            "name": "Vysokotlakový čistič PHD 170 D2",
+            "price": 79.99
+        },
+        {
+            "name": "Aku rázový uťahovák PPDSSA 12 A1 – bez akumulátora",
+            "price": 19.99
+        },
+        {
+            "name": "Aku krížový líniový laser 4 V PKLLP 360 B3",
+            "price": 29.99
+        },
+        {
+            "name": "Aku vŕtací skrutkovač PBSAP 20-Li A1",
+            "price": 79.99
+        },
+        {
+            "name": "Teplovzdušná fritéza 9 v 1",
+            "price": 49.99
+        },
+        {
+            "name": "Cestovný kufor, čierny, 77/87,5 l",
+            "price": 59.99
+        },
+        {
+            "name": "Drezová batéria Futura C",
+            "price": 39.99
+        },
+        {
+            "name": "Drevené odrážadlo/hojdací koník/podporný vozík",
+            "price": 14.99
+        },
+        {
+            "name": "Masážna pištoľ Premium CMGB A1/SOPMGB F5",
+            "price": 24.99
+        },
+        {
+            "name": "Aku skrutkovač na sadrokartón 20 V PTBSA 20-Li A1",
+            "price": 29.99
+        },
+        {
+            "name": "Súprava balkónového nábytku Palma, 3-dielna",
+            "price": 199
+        },
+        {
+            "name": "Súprava na sedenie Malaga, 3-dielna, sivá",
+            "price": 199
+        },
+        {
+            "name": "Balkónová súprava Tiros, 3-dielna",
+            "price": 199
+        },
+        {
+            "name": "Bazén Steel Pro Frame, Ø 366 x 76 cm",
+            "price": 59.99
+        },
+        {
+            "name": "Prístroj na čistenie škvŕn Spotclean Essential",
+            "price": 79.99
+        },
+        {
+            "name": "Príručný kufor, čierny, 30/35 l",
+            "price": 29.99
+        },
+        {
+            "name": "Zatemnený kempingový stan pre 4 osoby",
+            "price": 29.99
+        },
+        {
+            "name": "Náušnice Jona",
+            "price": 9.99
+        },
+        {
+            "name": "Balkónová súprava Bari, 3-dielna",
+            "price": 199
+        },
+        {
+            "name": "Aku pracovné svietidlo PAS 4000 A1",
+            "price": 19.99
+        },
+        {
+            "name": "Náramok Alexis s príveskom v tvare srdca",
+            "price": 9.99
+        },
+        {
+            "name": "Plynový gril s 3 plameňmi",
+            "price": 169
+        },
+        {
+            "name": "Priamočiara kyvadlová píla PSTK 800 D3",
+            "price": 24.99
+        },
+        {
+            "name": "Drevené odrážadlo/hojdací koník/podporný vozík",
+            "price": 19.99
+        },
+        {
+            "name": "Mäkká bábika Lena, 36 cm",
+            "price": 19.99
+        },
+        {
+            "name": "Vankúš Polygiene®, 70 x 90 cm",
+            "price": 9.99
+        },
+        {
+            "name": "Kontrolná kamera PKIK 4.3 A2",
+            "price": 29.99
+        },
+        {
+            "name": "Náramok Plura",
+            "price": 9.99
+        },
+        {
+            "name": "Náhrdelník s príveskom Cor",
+            "price": 7.99
+        },
+        {
+            "name": "Náramok s krížom Crux",
+            "price": 7.99
+        },
+        {
+            "name": "Krimpovacie kliešte s príslušenstvom",
+            "price": 9.99
+        },
+        {
+            "name": "Plynový gril Irvine s lávovými kameňmi",
+            "price": 79.99
+        },
+        {
+            "name": "Skracovacia a pokosová píla PKS 1500 C4",
+            "price": 49.99
+        },
+        {
+            "name": "Bazén s príslušenstvom Steel ProMAX™, Ø 3,6 x 1 m",
+            "price": 149
+        },
+        {
+            "name": "Krížový líniový laser PKLL 3 A1",
+            "price": 16.99
+        },
+        {
+            "name": "Gril na drevené uhlie Kansas s aktívnym prívodom vzduchu",
+            "price": 29.99
+        },
+        {
+            "name": "Dámske legíny",
+            "price": 4.99
+        },
+        {
+            "name": "Dámske krátke legíny Premium",
+            "price": 4.99
+        },
+        {
+            "name": "Aróma difuzér",
+            "price": 9.99
+        },
+        {
+            "name": "Nafukovačka XXL",
+            "price": 19.99
+        },
+        {
+            "name": "Súprava trysiek a elektród PPDES 18 A1/Kruhový vyrezávač PPKS 35 B3",
+            "price": 6.99
+        },
+        {
+            "name": "Plynový gril s 2 horákmi",
+            "price": 69.99
+        },
+        {
+            "name": "Dámske krátke legíny Premium",
+            "price": 4.99
+        },
+        {
+            "name": "Deliaca priečka/regál Liverpool, diel 2/2",
+            "price": 19.99
+        },
+        {
+            "name": "Náhrdelník s krížom Damaris",
+            "price": 7.99
+        },
+        {
+            "name": "Súprava LED svetiel na bicykel",
+            "price": 9.99
+        },
+        {
+            "name": "Príručný kufor, 30 l",
+            "price": 24.99
+        },
+        {
+            "name": "WC doska s detskou doskou",
+            "price": 9.99
+        },
+        {
+            "name": "Hojdacie závesné ležadlo Panama",
+            "price": 99.99
+        },
+        {
+            "name": "Stavebný Bluetooth® reproduktor PBL 40 A1 – bez akumulátora",
+            "price": 69.99
+        },
+        {
+            "name": "Brúska na hrany PKS 250 A1",
+            "price": 19.99
+        },
+        {
+            "name": "Aku vŕtací skrutkovač s príslušenstvom PBSA 12 E4",
+            "price": 39.99
+        },
+        {
+            "name": "Deliaca priečka/regál Liverpool, diel 1/2",
+            "price": 19.99
+        },
+        {
+            "name": "Aku fréza na hrany PPAKF 12 A1 – bez akumulátora",
+            "price": 29.99
+        },
+        {
+            "name": "Náušnice",
+            "price": 4.99
+        },
+        {
+            "name": "Náušnice Elsie",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenské lyžiarske nohavice",
+            "price": 6.99
+        },
+        {
+            "name": "Stavebnica vozidlá M",
+            "price": 9.99
+        },
+        {
+            "name": "Hrací stan so šmýkačkou",
+            "price": 69.99
+        },
+        {
+            "name": "Nástenné police, 3-dielna súprava",
+            "price": 4.99
+        },
+        {
+            "name": "Elektrický axiálny fúkač lístia PPELB 1650 A1",
+            "price": 49.99
+        },
+        {
+            "name": "Vysokotlakový čistič PHD 110 G2",
+            "price": 34.99
+        },
+        {
+            "name": "Aku pásová píla 20 V PMBA 20-Li A1 – bez akumulátora",
+            "price": 39.99
+        },
+        {
+            "name": "Dámska funkčná bunda",
+            "price": 9.99
+        },
+        {
+            "name": "Dievčenské tepláky, 2 kusy",
+            "price": 5.99
+        },
+        {
+            "name": "Elektrobicykel Classic",
+            "price": 799
+        },
+        {
+            "name": "Merač hrúbky laku PLDM A1/Digitálny tachometer PDDM A1",
+            "price": 7.99
+        },
+        {
+            "name": "Kocka na lezenie",
+            "price": 29.99
+        },
+        {
+            "name": "Digitálny uhlomer",
+            "price": 9.99
+        },
+        {
+            "name": "Dvojkomorový paddleboard Exotic",
+            "price": 199
+        },
+        {
+            "name": "Aku ručná kotúčová píla 12 V PHKSAP 12 B2 – bez akumulátora",
+            "price": 29.99
+        },
+        {
+            "name": "Plazmová rezačka PPS 40 C3",
+            "price": 79.99
+        },
+        {
+            "name": "Skrinka na topánky, biela",
+            "price": 19.99
+        },
+        {
+            "name": "Samorozkladací plážový stan",
+            "price": 6.99
+        },
+        {
+            "name": "Drevená súprava na upratovanie/Žehliaca doska/Sušiak na bielizeň",
+            "price": 16.99
+        },
+        {
+            "name": "Bazén s príslušenstvom Steel Pro, Ø 366 x 84 cm",
+            "price": 179
+        },
+        {
+            "name": "Detský podsedák, 125 – 150 cm",
+            "price": 7.99
+        },
+        {
+            "name": "Súprava regálových kociek, 3-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Smart zásuvka",
+            "price": 9.99
+        },
+        {
+            "name": "Prenosný kompresor s digitálnym zobrazením 12 V/230 V PMK 150 A1",
+            "price": 24.99
+        },
+        {
+            "name": "Domček pre bábiky s príslušenstvom",
+            "price": 29.99
+        },
+        {
+            "name": "Detská sedačka s hracím stolíkom 3 v 1",
+            "price": 49.99
+        },
+        {
+            "name": "Mestský elektrobicykel s remeňovým pohonom Gates X.3",
+            "price": 999
+        },
+        {
+            "name": "Masážna minipištoľ CMMG 3.7 A1/SOMMG 3.7 A1",
+            "price": 16.99
+        },
+        {
+            "name": "Multifunkčný rebrík 3 v 1",
+            "price": 59.99
+        },
+        {
+            "name": "Kruhový vyrezávač/Súprava trysiek a elektród",
+            "price": 5.99
+        },
+        {
+            "name": "Nafukovací čln",
+            "price": 39.99
+        },
+        {
+            "name": "Súprava kolíkových kľúčov, 16-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Robotický vysávač so sacou stanicou SSR AA1",
+            "price": 199
+        },
+        {
+            "name": "Akumulátor 12 V/2,5 Ah PAPK 12 2.5 B1 + Nabíjačka 6 A PLGK 12 6.0 B1",
+            "price": 16.99
+        },
+        {
+            "name": "Brúska na opracovanie stien a podláh PWBS 180 B3",
+            "price": 39.99
+        },
+        {
+            "name": "Sedlo na bicykel",
+            "price": 4.99
+        },
+        {
+            "name": "Detská hudobná hračka/Detská tabuľa",
+            "price": 7.99
+        },
+        {
+            "name": "Dievčenská nepremokavá bunda",
+            "price": 6.99
+        },
+        {
+            "name": "Napínacia džersejová plachta, 90 – 100 x 200 cm",
+            "price": 3.99
+        },
+        {
+            "name": "Power Steel bazén s filtračným čerpadlom a zastrešením",
+            "price": 299
+        },
+        {
+            "name": "Plyšová bábika BABY born Pink Love, 30 cm",
+            "price": 6.99
+        },
+        {
+            "name": "Detský bazén so strieškou, Ø 244 x 51 cm",
+            "price": 59.99
+        },
+        {
+            "name": "Žehliaca kefa na vlasy",
+            "price": 6.99
+        },
+        {
+            "name": "Sedacia súprava, 4-dielna, antracitová (diel 1/2)",
+            "price": 159
+        },
+        {
+            "name": "Ochranná podložka/Organizér do kufra",
+            "price": 3.99
+        },
+        {
+            "name": "Vkladacie dno do boxu Parkside",
+            "price": 4.99
+        },
+        {
+            "name": "Bábika Charlene",
+            "price": 29.99
+        },
+        {
+            "name": "Skladacia zváracia kabína PSSK 50 A1",
+            "price": 49.99
+        },
+        {
+            "name": "Sedacia súprava, 4-dielna, antracitová (diel 2/2)",
+            "price": 169
+        },
+        {
+            "name": "Zavlažovač EcoLine",
+            "price": 6.99
+        },
+        {
+            "name": "Stolná LED lampa",
+            "price": 19.99
+        },
+        {
+            "name": "Nafukovačka, 140 x 120 cm",
+            "price": 9.99
+        },
+        {
+            "name": "Nafukovací kajak Touring, 2-miestny",
+            "price": 139
+        },
+        {
+            "name": "Posteľná bielizeň z bavlny Renforcé, 200 x 220 cm",
+            "price": 29.99
+        },
+        {
+            "name": "Čistič na okná",
+            "price": 4.99
+        },
+        {
+            "name": "Skartovačka UAVS 450 A1",
+            "price": 169
+        },
+        {
+            "name": "Dvojitá brúska PDOS 200 C2",
+            "price": 24.99
+        },
+        {
+            "name": "Rodinný stan pre 6 osôb",
+            "price": 59.99
+        },
+        {
+            "name": "Odstraňovač zhrubnutej kože SOHNT 3.7 A1",
+            "price": 5.99
+        },
+        {
+            "name": "Kuchynská batéria Albedo",
+            "price": 29.99
+        },
+        {
+            "name": "Rebrík a kĺzačka 2 v 1",
+            "price": 19.99
+        },
+        {
+            "name": "Box na malé súčiastky L, 2 kusy",
+            "price": 3.99
+        },
+        {
+            "name": "Stojacia LED lampa",
+            "price": 29.99
+        },
+        {
+            "name": "Rodinný bazén FC Bayern Mníchov",
+            "price": 19.99
+        },
+        {
+            "name": "Záhradný box, 500 l",
+            "price": 79.99
+        },
+        {
+            "name": "Napínacia džersejová plachta, 140 – 160 x 200 cm",
+            "price": 4.99
+        },
+        {
+            "name": "Vankúš, 70 x 90 cm",
+            "price": 5.99
+        },
+        {
+            "name": "Nabíjací ruksak na akumulátory 20 V/40 V - bez akumulátora",
+            "price": 69.99
+        },
+        {
+            "name": "LED svetelný pás, 10 m",
+            "price": 7.99
+        },
+        {
+            "name": "Spací vak",
+            "price": 12.99
+        },
+        {
+            "name": "Dámske gumáky",
+            "price": 9.99
+        },
+        {
+            "name": "Ručná kotúčová píla PHKS 1350 E4",
+            "price": 29.99
+        },
+        {
+            "name": "Aku tavná lepiaca pištoľ PHPA 4 C4/Aku gravírovačka PAGG 4 B2",
+            "price": 6.99
+        },
+        {
+            "name": "Tričko s dlhým rukávom, 2 kusy",
+            "price": 6.99
+        },
+        {
+            "name": "Aku pásová píla PMBA 20-Li B2 – bez akumulátora",
+            "price": 39.99
+        },
+        {
+            "name": "Dámske funkčné capri legíny",
+            "price": 3.99
+        },
+        {
+            "name": "Aku teplovzdušná pištoľ 20 V PHLGA 20-Li B1 – bez akumulátora",
+            "price": 12.99
+        },
+        {
+            "name": "Nabíjačka autobatérií ULGD 5.0 E4",
+            "price": 8.99
+        },
+        {
+            "name": "Súprava dóz na potraviny, 13-dielna",
+            "price": 8.99
+        },
+        {
+            "name": "Mobilný skladací zvárací stôl",
+            "price": 39.99
+        },
+        {
+            "name": "Detská stolička",
+            "price": 6.99
+        },
+        {
+            "name": "Súprava termopohárov Tavolino",
+            "price": 7.99
+        },
+        {
+            "name": "Robot na čistenie bazénov CRPR 50 A1",
+            "price": 149
+        },
+        {
+            "name": "Regál do detskej izby",
+            "price": 16.99
+        },
+        {
+            "name": "Dámske tehotenské rifľové šortky",
+            "price": 5.99
+        },
+        {
+            "name": "Súprava bitov na račňu a skrutkovač, 43-dielna",
+            "price": 7.99
+        },
+        {
+            "name": "Súprava špeciálnych vrtákov PSB 6 A1",
+            "price": 3.99
+        },
+        {
+            "name": "Aku stavebné rádio PRFMA 20-Li A1 – bez akumulátora",
+            "price": 49.99
+        },
+        {
+            "name": "Elektrický rýchlovarný hrniec SSM 1000 C1/SOSM 1000 C1",
+            "price": 49.99
+        },
+        {
+            "name": "Ochranný poťah na autosedadlo",
+            "price": 8.99
+        },
+        {
+            "name": "Záhradné kreslo Miami",
+            "price": 49.99
+        },
+        {
+            "name": "LED závesné svietidlo",
+            "price": 12.99
+        },
+        {
+            "name": "Bavlnený koberec, 140 x 200 cm",
+            "price": 14.99
+        },
+        {
+            "name": "Generátor chlóru",
+            "price": 129
+        },
+        {
+            "name": "Vysokotlakový čistič PHDF 150 A1",
+            "price": 59.99
+        },
+        {
+            "name": "Pneumatický rázový uťahovák PDSS 310 C6",
+            "price": 24.99
+        },
+        {
+            "name": "Bluetooth® slúchadlá na uši",
+            "price": 8.99
+        },
+        {
+            "name": "Vyvýšený záhon s odkladacou plochou Kompakt",
+            "price": 49.99
+        },
+        {
+            "name": "Pumpa s manometrom XL",
+            "price": 5.99
+        },
+        {
+            "name": "Prenosný pracovný stôl s držiakom náradia",
+            "price": 69.99
+        },
+        {
+            "name": "Organizér na drobnosti",
+            "price": 9.99
+        },
+        {
+            "name": "Fitnes pomôcka",
+            "price": 5.99
+        },
+        {
+            "name": "Chlapčenská nepremokavá bunda",
+            "price": 8.99
+        },
+        {
+            "name": "Sklápacie kreslo",
+            "price": 29.99
+        },
+        {
+            "name": "Nafukovací kajak Touring, 1-miestny",
+            "price": 139
+        },
+        {
+            "name": "Stojacia LED lampa",
+            "price": 29.99
+        },
+        {
+            "name": "Elektrická strunová kosačka PERT 300 C1",
+            "price": 9.99
+        },
+        {
+            "name": "Detský stan so šmýkačkou",
+            "price": 89.99
+        },
+        {
+            "name": "Špirála na čistenie potrubia 2 v 1",
+            "price": 9.99
+        },
+        {
+            "name": "Hliníková zásuvková lišta",
+            "price": 5.99
+        },
+        {
+            "name": "Chlapčenské body pre bábätká z biobavlny, 5 kusov",
+            "price": 6.99
+        },
+        {
+            "name": "Špeciálne vrtáky",
+            "price": 3.99
+        },
+        {
+            "name": "Kliešťový multimeter PZM 2 B4/Hrotový multimeter PSM 2 B4",
+            "price": 7.99
+        },
+        {
+            "name": "Kompresor s automatickým hadicovým bubnom PKS 1100 A1",
+            "price": 69.99
+        },
+        {
+            "name": "Račňový skrutkovač s bitmi PSRB 31 A1",
+            "price": 4.99
+        },
+        {
+            "name": "Elektrická reťazová píla PPEKS 2500 A1",
+            "price": 79.99
+        }
+    ],
+    "priamo-z-pece": [
+        {
+            "name": "Kaizerka špeciál",
+            "price": 0.12
+        },
+        {
+            "name": "Viaczrnný chlieb",
+            "price": 1.49
+        },
+        {
+            "name": "Rhombit Jalapeños-Cheddar",
+            "price": 0.69
+        },
+        {
+            "name": "Pizza donut",
+            "price": 0.99
+        },
+        {
+            "name": "Ovocný koláč",
+            "price": 1.49
+        },
+        {
+            "name": "Linecké maslové koliesko",
+            "price": 0.79
+        },
+        {
+            "name": "Medovo-maková taštička",
+            "price": 0.45
+        },
+        {
+            "name": "Perníček",
+            "price": 0.49
+        },
+        {
+            "name": "Rustikálny chlieb z kamennej pece",
+            "price": 1.59
+        }
+    ],
+    "sport-a-volny-cas-insp": [
+        {
+            "name": "Mestský elektrobicykel s prehadzovačkou Shimano CUES Y.3",
+            "price": 1499
+        },
+        {
+            "name": "Mestský elektrobicykel s prehadzovačkou Shimano CUES X.3",
+            "price": 899
+        },
+        {
+            "name": "Vodná stena Discovery Wall",
+            "price": 119
+        },
+        {
+            "name": "Fitnes pomôcka",
+            "price": 5.99
+        },
+        {
+            "name": "Nafukovačka, 140 x 120 cm",
+            "price": 9.99
+        },
+        {
+            "name": "Bazén Steel Pro MAX™, 396 x 122 cm",
+            "price": 449
+        },
+        {
+            "name": "Nafukovací kajak Touring, 2-miestny",
+            "price": 139
+        },
+        {
+            "name": "Prilba na horský bicykel",
+            "price": 24.99
+        },
+        {
+            "name": "Nafukovací kajak Touring, 1-miestny",
+            "price": 139
+        },
+        {
+            "name": "Rodinný bazén FC Bayern Mníchov",
+            "price": 19.99
+        },
+        {
+            "name": "Skladací kufor, 40 l",
+            "price": 49.99
+        },
+        {
+            "name": "Samorozkladací plážový stan",
+            "price": 6.99
+        },
+        {
+            "name": "Generátor chlóru",
+            "price": 129
+        },
+        {
+            "name": "Power Steel bazén s filtračným čerpadlom a zastrešením",
+            "price": 299
+        },
+        {
+            "name": "Detský bazén so strieškou, Ø 244 x 51 cm",
+            "price": 59.99
+        },
+        {
+            "name": "Elektrobicykel Classic",
+            "price": 799
+        },
+        {
+            "name": "Bazén s príslušenstvom Steel ProMAX™, Ø 3,6 x 1 m",
+            "price": 149
+        },
+        {
+            "name": "Príručný kufor, 30/35 l, čierna",
+            "price": 49.99
+        },
+        {
+            "name": "Nafukovačka XXL",
+            "price": 19.99
+        },
+        {
+            "name": "Detské boby AlpenRace",
+            "price": 49.99
+        },
+        {
+            "name": "Mestský elektrobicykel s remeňovým pohonom Gates X.3",
+            "price": 999
+        },
+        {
+            "name": "Súprava LED svetiel na bicykel",
+            "price": 9.99
+        },
+        {
+            "name": "Zatemnený kempingový stan pre 4 osoby",
+            "price": 29.99
+        },
+        {
+            "name": "Vzdušný hokej KiddySpeed",
+            "price": 54.99
+        },
+        {
+            "name": "Sedlo na bicykel",
+            "price": 4.99
+        },
+        {
+            "name": "Bazén s príslušenstvom Steel Pro, Ø 366 x 84 cm",
+            "price": 179
+        },
+        {
+            "name": "Príručný kufor, čierny, 30/35 l",
+            "price": 29.99
+        },
+        {
+            "name": "Dvojkomorový paddleboard Exotic",
+            "price": 199
+        },
+        {
+            "name": "Bazén Steel Pro Frame, Ø 366 x 76 cm",
+            "price": 59.99
+        }
+    ],
+    "sport-a-volny-cas": [
+        {
+            "name": "Dámska freeridová bunda",
+            "price": 29.99
+        },
+        {
+            "name": "Pánska freeridová bunda",
+            "price": 29.99
+        },
+        {
+            "name": "Dámske freeridové nohavice",
+            "price": 19.99
+        },
+        {
+            "name": "Pánske freeridové nohavice",
+            "price": 19.99
+        },
+        {
+            "name": "Pánske lyžiarske nohavice",
+            "price": 19.99
+        },
+        {
+            "name": "Dámske funkčné tričko",
+            "price": 9.99
+        },
+        {
+            "name": "Dámske funkčné spodné tričko",
+            "price": 9.99
+        },
+        {
+            "name": "Pánske funkčné spodné tričko",
+            "price": 9.99
+        },
+        {
+            "name": "Dámske funkčné termolegíny",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske funkčné spodné nohavice",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske funkčné spodné nohavice",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske čižmy",
+            "price": 19.99
+        },
+        {
+            "name": "Dámska/pánska kukla pod prilbu Premium",
+            "price": 5.99
+        },
+        {
+            "name": "Dámske/Pánske lyžiarske a snowboardové okuliare",
+            "price": 8.99
+        },
+        {
+            "name": "Pánske flísové funkčné tričko",
+            "price": 14.99
+        },
+        {
+            "name": "Dámske flísové funkčné tričko",
+            "price": 14.99
+        },
+        {
+            "name": "Chlapčenské lyžiarske nohavice",
+            "price": 12.99
+        }
+    ],
+    "vianocne-darceky-a-hracky": [
+        {
+            "name": "Miniatúrna stavebnica",
+            "price": 7.99
+        },
+        {
+            "name": "Drevená kreatívna súprava",
+            "price": 7.99
+        },
+        {
+            "name": "Drevená stavebnica",
+            "price": 7.99
+        },
+        {
+            "name": "Furby Furblet",
+            "price": 9.99
+        },
+        {
+            "name": "Plyšová hračka, 25 cm",
+            "price": 9.99
+        },
+        {
+            "name": "Vrták/Súprava vrtákov",
+            "price": 9.99
+        },
+        {
+            "name": "Drevená motorická hračka",
+            "price": 9.99
+        },
+        {
+            "name": "Drevená hra na rozvoj motoriky",
+            "price": 14.99
+        },
+        {
+            "name": "Bábika Piccolina First Baby",
+            "price": 14.99
+        },
+        {
+            "name": "Plyšové zvieratko XXL",
+            "price": 14.99
+        },
+        {
+            "name": "Baby Einstein Hudobný nástroj pre bábätká",
+            "price": 14.99
+        },
+        {
+            "name": "Hrací a vzdelávací box",
+            "price": 17.99
+        },
+        {
+            "name": "Drevené odrážadlo/hojdací koník/podporný vozík",
+            "price": 22.99
+        },
+        {
+            "name": "Hlava bábiky Charlene Super Model na česanie a líčenie",
+            "price": 27.99
+        },
+        {
+            "name": "Drevená hračka",
+            "price": 2.99
+        },
+        {
+            "name": "Drevená motorická hračka",
+            "price": 7.99
+        },
+        {
+            "name": "Drevená motorická kuchynská hračka",
+            "price": 9.99
+        },
+        {
+            "name": "Drevený hudobný nástroj",
+            "price": 9.99
+        },
+        {
+            "name": "Bábika Piccolina First Words Baby",
+            "price": 14.99
+        }
+    ],
+    "vianocne-dekoracie-a-moda": [
+        {
+            "name": "Stojan na vianočný stromček",
+            "price": 16.99
+        },
+        {
+            "name": "Stojan na vianočný stromček",
+            "price": 11.99
+        },
+        {
+            "name": "Vianočná rohožka, 40 x 60 cm",
+            "price": 1.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 580 LED",
+            "price": 14.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 1 000 LED",
+            "price": 15.99
+        },
+        {
+            "name": "Luskáčik",
+            "price": 4.99
+        },
+        {
+            "name": "Solárna svetelná LED reťaz, 100 LED",
+            "price": 3.99
+        },
+        {
+            "name": "Svetelný LED strom, 200 LED",
+            "price": 11.99
+        },
+        {
+            "name": "Svetelný LED záves, 440 LED",
+            "price": 14.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 200 LED",
+            "price": 3.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 700 LED",
+            "price": 11.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 580 LED",
+            "price": 10.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 120 LED",
+            "price": 4.49
+        },
+        {
+            "name": "Svetelná LED reťaz, 200 LED",
+            "price": 6.99
+        },
+        {
+            "name": "Svetelná LED reťaz, 100/120 LED",
+            "price": 4.49
+        },
+        {
+            "name": "Svetelný LED záves, vločka/hviezda",
+            "price": 5.99
+        },
+        {
+            "name": "Svetelná LED reťaz",
+            "price": 7.99
+        },
+        {
+            "name": "LED svetelná reťaz so zvukovým senzorom",
+            "price": 7.99
+        },
+        {
+            "name": "Svetelná reťaz, 20 LED",
+            "price": 1.49
+        },
+        {
+            "name": "LED svetelná reťaz, 200 LED",
+            "price": 3.49
+        },
+        {
+            "name": "LED svietnik",
+            "price": 6.99
+        },
+        {
+            "name": "LED jedľová girlanda",
+            "price": 12.99
+        },
+        {
+            "name": "3D LED svetelná dekorácia",
+            "price": 34.99
+        },
+        {
+            "name": "Dekoratívna LED figúrka, veľká",
+            "price": 12.99
+        },
+        {
+            "name": "3D svetelná LED figúrka",
+            "price": 15.99
+        },
+        {
+            "name": "Samonafukovacia vianočná LED figúrka",
+            "price": 29.99
+        },
+        {
+            "name": "Dekoratívny LED domček s pohyblivými figúrkami",
+            "price": 7.99
+        },
+        {
+            "name": "Dekoratívny LED domček",
+            "price": 4.99
+        },
+        {
+            "name": "Vianočná LED dekorácia",
+            "price": 5.99
+        },
+        {
+            "name": "Vianočná LED hviezda",
+            "price": 3.49
+        },
+        {
+            "name": "Bezkáblové LED sviečky na vianočný stromček, 15 kusov",
+            "price": 15.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm",
+            "price": 14.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 120 cm",
+            "price": 7.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm",
+            "price": 49.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm",
+            "price": 22.99
+        },
+        {
+            "name": "Ozdoby na vianočný stromček, 51-dielna súprava",
+            "price": 4.99
+        },
+        {
+            "name": "Ozdoby na vianočný stromček, 26-dielna súprava",
+            "price": 3.49
+        },
+        {
+            "name": "LED deka pod vianočný stromček",
+            "price": 5.49
+        },
+        {
+            "name": "Umelý vianočný ministromček, 40 cm",
+            "price": 3.99
+        },
+        {
+            "name": "Drevený vianočný stromček, 160 cm",
+            "price": 17.99
+        },
+        {
+            "name": "Vianočná LED dekorácia",
+            "price": 4.99
+        },
+        {
+            "name": "LED sviečky",
+            "price": 11.99
+        },
+        {
+            "name": "LED sklenená dekorácia",
+            "price": 3.49
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm",
+            "price": 65.99
+        },
+        {
+            "name": "Gule na vianočný stromček, 20 kusov",
+            "price": 3.49
+        },
+        {
+            "name": "Gule na vianočný stromček, 30 kusov",
+            "price": 3.49
+        },
+        {
+            "name": "Gule na vianočný stromček, 24 kusov",
+            "price": 1.49
+        },
+        {
+            "name": "Ozdoby na vianočný stromček, 69 kusov",
+            "price": 11.99
+        },
+        {
+            "name": "Dekoratívny trpaslík/sob",
+            "price": 4.99
+        },
+        {
+            "name": "LED lampáš s automatickým snežením",
+            "price": 8.99
+        },
+        {
+            "name": "Snehová guľa s hudbou",
+            "price": 3.99
+        },
+        {
+            "name": "LED svietniky/Dekoratívne LED gule",
+            "price": 9.99
+        },
+        {
+            "name": "LED vianočná dedinka s pohyblivými prvkami",
+            "price": 11.99
+        },
+        {
+            "name": "Dekoratívny trpaslík XXL",
+            "price": 6.99
+        },
+        {
+            "name": "Dekoratívny vankúš s vianočným motívom, 40 x 40 cm",
+            "price": 5.99
+        },
+        {
+            "name": "Vianočná záhradná LED dekorácia",
+            "price": 4.99
+        },
+        {
+            "name": "Dekoratívne LED osvetlenie",
+            "price": 21.99
+        },
+        {
+            "name": "Súprava LED vianočných stromčekov a adventného venca",
+            "price": 32.99
+        },
+        {
+            "name": "Obrus, 140 x 240 cm",
+            "price": 7.99
+        },
+        {
+            "name": "Vianočné ozdoby, 3 kusy",
+            "price": 1.99
+        },
+        {
+            "name": "Vianočná dekorácia/ozdoba",
+            "price": 1.49
+        },
+        {
+            "name": "Plstený adventný kalendár",
+            "price": 4.99
+        },
+        {
+            "name": "Adventný veniec",
+            "price": 5.99
+        },
+        {
+            "name": "Adventná dekorácia",
+            "price": 5.49
+        },
+        {
+            "name": "Drevený adventný kalendár",
+            "price": 11.99
+        },
+        {
+            "name": "Vonná sviečka v skle",
+            "price": 5.99
+        },
+        {
+            "name": "LED svietiaca hviezda 3D",
+            "price": 7.99
+        },
+        {
+            "name": "Svetelný LED záves, 40 LED",
+            "price": 4.99
+        },
+        {
+            "name": "Holografická 3D LED hviezda",
+            "price": 6.99
+        },
+        {
+            "name": "Dekoratívny LED veniec",
+            "price": 14.99
+        },
+        {
+            "name": "Svetelná LED dekorácia",
+            "price": 11.99
+        },
+        {
+            "name": "Vosková LED sviečka",
+            "price": 5.99
+        },
+        {
+            "name": "Dekoratívne mašle, 2 kusy",
+            "price": 1.49
+        },
+        {
+            "name": "Rustikálne sviečky, 4 kusy",
+            "price": 4.99
+        },
+        {
+            "name": "LED sviečky z prírodného vosku",
+            "price": 4.99
+        },
+        {
+            "name": "Vonná sviečka a vôňa do interiéru",
+            "price": 4.99
+        },
+        {
+            "name": "Súprava servírovacích tanierov/Dóza na sušienky",
+            "price": 4.99
+        },
+        {
+            "name": "Vykrajovačky na vianočné pečivo v dóze, 19-dielna súprava",
+            "price": 4.99
+        },
+        {
+            "name": "Svetelný LED záves, 200 LED, 6 m",
+            "price": 7.99
+        },
+        {
+            "name": "Utierky na riad, 50 x 70 cm, 2 kusy",
+            "price": 2.49
+        },
+        {
+            "name": "Svetelná reťaz s cencúľmi, 148 LED",
+            "price": 11.99
+        },
+        {
+            "name": "Obrus, 130 x 160 cm",
+            "price": 2.49
+        },
+        {
+            "name": "Súprava na výrobu dvier pre vianočného škriatka",
+            "price": 2.49
+        },
+        {
+            "name": "LED svietiace tyčky",
+            "price": 4.99
+        },
+        {
+            "name": "Detská kuchynská zástera s vianočným motívom",
+            "price": 2.99
+        },
+        {
+            "name": "LED vianočná papierová hviezda",
+            "price": 6.99
+        },
+        {
+            "name": "Plyšová súprava pre bábätká",
+            "price": 4.99
+        },
+        {
+            "name": "Dievčenská/chlapčenská vianočná súprava pre bábätká, 2-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Dámsky vianočný kardigán",
+            "price": 7.99
+        },
+        {
+            "name": "Dámska/Pánska pletená čiapka",
+            "price": 3.99
+        },
+        {
+            "name": "Dámske/pánske termoponožky, 2 páry",
+            "price": 2.99
+        },
+        {
+            "name": "Dámske vianočné papuče",
+            "price": 3.49
+        },
+        {
+            "name": "Dámsky overal",
+            "price": 7.99
+        },
+        {
+            "name": "Dámsky flísový vianočný overal",
+            "price": 7.99
+        },
+        {
+            "name": "Dámske legíny",
+            "price": 5.99
+        },
+        {
+            "name": "Dámske vianočné legíny",
+            "price": 5.99
+        },
+        {
+            "name": "Vianočný pulóver",
+            "price": 7.99
+        },
+        {
+            "name": "Dámsky vianočný pulóver Premium",
+            "price": 7.99
+        },
+        {
+            "name": "Dámsky vianočný pulóver",
+            "price": 7.99
+        },
+        {
+            "name": "Dámsky vianočný pulóver",
+            "price": 7.99
+        },
+        {
+            "name": "Dámske flanelové pyžamo",
+            "price": 8.99
+        },
+        {
+            "name": "Dámske velúrové pyžamo",
+            "price": 5.99
+        },
+        {
+            "name": "Dámske vianočné pyžamo",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske nohavičky, 5 kusov",
+            "price": 3.99
+        },
+        {
+            "name": "Dámske pletené šaty",
+            "price": 7.99
+        },
+        {
+            "name": "Dámske pletené vianočné šaty",
+            "price": 7.99
+        },
+        {
+            "name": "Dámske tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Dámske vianočné tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Dámska vianočná mikina",
+            "price": 7.99
+        },
+        {
+            "name": "Dámska vianočná mikina",
+            "price": 7.99
+        },
+        {
+            "name": "Pánske vianočné papuče",
+            "price": 3.49
+        },
+        {
+            "name": "Pánsky vianočný pulóver Premium s LED efektom",
+            "price": 8.99
+        },
+        {
+            "name": "Pánsky vianočný pulóver",
+            "price": 7.99
+        },
+        {
+            "name": "Pánsky vianočný pulóver",
+            "price": 7.99
+        },
+        {
+            "name": "Pánske flanelové pyžamo",
+            "price": 8.99
+        },
+        {
+            "name": "Pánske velúrové pyžamo",
+            "price": 5.99
+        },
+        {
+            "name": "Pánske vianočné pyžamo",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske vianočné ponožky, 3 páry",
+            "price": 1.99
+        },
+        {
+            "name": "Pánska vianočná mikina",
+            "price": 7.99
+        },
+        {
+            "name": "Pánske vianočné tepláky",
+            "price": 6.99
+        },
+        {
+            "name": "Chlapčenský vianočný pulóver s LED efektom",
+            "price": 6.99
+        },
+        {
+            "name": "Chlapčenský vianočný pulóver Premium s LED efektom",
+            "price": 11.99
+        },
+        {
+            "name": "Chlapčenský vianočný pulóver",
+            "price": 6.99
+        },
+        {
+            "name": "Chlapčenský pulóver",
+            "price": 6.99
+        },
+        {
+            "name": "Chlapčenské pyžamo",
+            "price": 4.99
+        },
+        {
+            "name": "Chlapčenská vianočná tepláková súprava",
+            "price": 9.99
+        },
+        {
+            "name": "Dievčenské pletené vianočné šaty",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenské legíny",
+            "price": 5.99
+        },
+        {
+            "name": "Dievčenský vianočný pulóver s LED efektom Premium",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenský vianočný pulóver s LED efektom",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenský vianočný pulóver",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenské vianočné pyžamo",
+            "price": 4.99
+        },
+        {
+            "name": "Dievčenské pletené legíny",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenská vianočná tepláková súprava",
+            "price": 9.99
+        },
+        {
+            "name": "Chlapčenské vianočné pyžamo",
+            "price": 3.99
+        },
+        {
+            "name": "Chlapčenská vianočná tepláková súprava, 2-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Dievčenské vianočné pyžamo",
+            "price": 3.99
+        },
+        {
+            "name": "Dievčenské úpletové šaty",
+            "price": 5.99
+        },
+        {
+            "name": "Dievčenská vianočná tepláková súprava, 2-dielna",
+            "price": 6.99
+        },
+        {
+            "name": "Pánske pyžamo LIDL",
+            "price": 6.99
+        }
+    ],
+    "vianocne-dekoracie": [
+        {
+            "name": "3D svetelná LED figúrka",
+            "price": 15.99
+        },
+        {
+            "name": "Svetelná reťaz s cencúľmi, 148 LED",
+            "price": 11.99
+        },
+        {
+            "name": "Svetelná LED reťaz/dekorácia",
+            "price": 6.99
+        },
+        {
+            "name": "LED stromček",
+            "price": 19.99
+        },
+        {
+            "name": "Vianočná kovová LED dekorácie",
+            "price": 24.99
+        }
+    ],
+    "vianocne-sety": [
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, červené + Svetelná LED reťaz, 700 LED, teplá biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, zlaté + Svetelná LED reťaz, 700 LED, teplá biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, strieborné + Svetelná LED reťaz, 700 LED, teplá biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, zelené + Svetelná LED reťaz, 700 LED, teplá biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, červené + Svetelná LED reťaz, 700 LED, studená biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, zlaté + Svetelná LED reťaz, 700 LED, studená biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, strieborné + Svetelná LED reťaz, 700 LED, studená biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, zelené + Svetelná LED reťaz, 700 LED, studená biela",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, červené + Svetelná LED reťaz, 700 LED, farebná",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, zlaté + Svetelná LED reťaz, 700 LED, farebná",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, strieborné + Svetelná LED reťaz, 700 LED, farebná",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 210 cm + Ozdoby na stromček, 69 kusov, zelené + Svetelná LED reťaz, 700 LED, farebná",
+            "price": 79.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Ozdoby na stromček, 51 kusov, červené/zlaté + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Ozdoby na stromček, 51 kusov, zlaté + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Ozdoby na stromček, 51 kusov, bledoružové + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Ozdoby na stromček, 51 kusov, zelené + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Ozdoby, 51 kusov, červené/zlaté + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Ozdoby, 51 kusov, zlaté + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Ozdoby, 51 kusov, bledoružové + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Ozdoby, 51 kusov, zelené + Svetelná LED reťaz, 580 LED, teplá biela",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, červené/zlaté",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, zlaté",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, bledoružové",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, zelené",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, červené/zlaté",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, zlaté",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, bledoružové",
+            "price": 44.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 180 cm + Farebné svetelná LED reťaz + Ozdoby, červené/zlaté",
+            "price": 44.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, červené/zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, bledoružové",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, zelené",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, červené/zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, bledoružové",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, teplá biela + Ozdoby, zelené",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, červené/zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, bledoružové",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, zelené",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, červené/zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, bledoružové",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Svetelná LED reťaz, studená biela + Ozdoby, zelené",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, červené/zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, bledoružové",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, zelené",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, červené/zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, zlaté",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, bledoružové",
+            "price": 26.99
+        },
+        {
+            "name": "Zasnežený umelý vianočný stromček, 150 cm + Farebná svetelná LED reťaz + Ozdoby, zelené",
+            "price": 26.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 120 cm + Gule na vianočný stromček, 30 kusov + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček, zelená + Gule na vianočný stromček, 30 kusov, strieborná + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček, 120 cm, zelená + Gule na vianočný stromček, 30 kusov, zelená + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček + Gule na vianočný stromček, 30 kusov, zelená/červená/zlatá + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček, zasnežený + Gule na vianočný stromček, 30 kusov, zlatá/bledoružová/medená + Svetelná LED reťaz",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček, zasnežený + Gule na vianočný stromček, 30 kusov, strieborná + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček, zasnežený + Gule na vianočný stromček, 30 kusov, zelená + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        },
+        {
+            "name": "Umelý vianočný stromček, zasnežený + Gule na vianočný stromček, zelená/červená/zlatá + Svetelná LED reťaz, teplá biela",
+            "price": 18.99
+        }
+    ],
+    "zazracny-cas-vianoc": [
+        {
+            "name": "Detské pyžamo",
+            "price": 12.99
+        },
+        {
+            "name": "Stavebné vozidlo na diaľkové ovládanie",
+            "price": 29.99
+        },
+        {
+            "name": "Hračkárske auto",
+            "price": 11.99
+        },
+        {
+            "name": "Modelárska súprava Mayflower/Titanic/Victory",
+            "price": 26.99
+        },
+        {
+            "name": "Magnetická stavebnica",
+            "price": 9.99
+        },
+        {
+            "name": "Stolné minihry",
+            "price": 15.99
+        },
+        {
+            "name": "Detské vysielačky, 2 kusy",
+            "price": 24.99
+        },
+        {
+            "name": "Stavebnica Clippy S",
+            "price": 8.99
+        },
+        {
+            "name": "Úložný box, 25 x 37,5 x 18 cm",
+            "price": 24.99
+        },
+        {
+            "name": "Drevená hracia súprava Montessori",
+            "price": 7.99
+        },
+        {
+            "name": "Železničná súprava",
+            "price": 29.99
+        }
+    ],
+    "zlavy-lidl-plus": [
+        {
+            "name": "Cherry paradajky datľové",
+            "price": 1.29
+        },
+        {
+            "name": "Víno \"MOVINO\" Túžba",
+            "price": 5.18
+        },
+        {
+            "name": "Víno \"JM Vinárstvo\"",
+            "price": 5.19
+        },
+        {
+            "name": "Víno \"Platinum\"",
+            "price": 5.2
+        }
+    ]
+}
